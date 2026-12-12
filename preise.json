@@ -1,448 +1,488 @@
 {
-    "verlauf":  [
-                    {
-                        "datum":  "2026-12-05 11:30",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189.99,
-                        "haendler":  "voelkner (via geizhals, versandkostenfrei)",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-05 11:30",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  415.9,
-                        "haendler":  "BerryBase (versandkostenfrei ab 200 EUR)",
-                        "url":  "https://www.berrybase.de/raspberry-pi-5-16gb-ram"
-                    },
-                    {
-                        "datum":  "2026-12-05 11:30",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  308.99,
-                        "haendler":  "refurbed (neXchance_IT, i5-8400T/512GB)",
-                        "url":  "https://www.refurbed.de/p/lenovo-thinkcentre-m720q-tiny/51145/"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189,
-                        "haendler":  "geizhals Bestpreis",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "gebraucht",
-                        "preis":  170,
-                        "haendler":  "eBay (Slowenien, 150 + ca. 20 Versand, Preisvorschlag)",
-                        "url":  "https://www.ebay.de/itm/137962728514"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "gebraucht",
-                        "preis":  145,
-                        "haendler":  "Kleinanzeigen Brachttal (abgelaufen)",
-                        "url":  "https://www.kleinanzeigen.de/s-anzeige/2-raspberry-pi-5-mit-8-gb-ram/3464369721-228-4874"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  329,
-                        "haendler":  "geizhals Bestpreis",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3383358.html"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  210,
-                        "haendler":  "eBay (i5-8400T/500GB, zzgl. Versand, unverifiziert)",
-                        "url":  "https://www.ebay.de/itm/168799202899"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  210,
-                        "haendler":  "eBay (i3/256GB+1TB, zzgl. Versand, unverifiziert)",
-                        "url":  "https://www.ebay.de/itm/137317811736"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  249.9,
-                        "haendler":  "eBay (i5-9500T/256GB)",
-                        "url":  "https://www.ebay.de/itm/147655007790"
-                    },
-                    {
-                        "datum":  "2026-12-06 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  299,
-                        "haendler":  "Lapstore (i5-8400T/256GB)",
-                        "url":  "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189.99,
-                        "haendler":  "geizhals/Klarna Bestpreis",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "gebraucht",
-                        "preis":  155,
-                        "haendler":  "Kleinanzeigen (neu versiegelt, privat, zzgl. Versand)",
-                        "url":  "https://www.kleinanzeigen.de/s-raspberry-pi-5-8gb/k0"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  342.9,
-                        "haendler":  "geizhals Bestpreis (Snapshot 26.11.)",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  199.9,
-                        "haendler":  "eBay (i5-8400T/256GB, ohne Antenne, zzgl. Versand, unverifiziert)",
-                        "url":  "https://www.ebay.de/itm/235532710512"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  269,
-                        "haendler":  "eBay (i5-9400T/512GB)",
-                        "url":  "https://www.ebay.de/itm/168585349196"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  299,
-                        "haendler":  "Lapstore (i5-8400T/256GB)",
-                        "url":  "https://www.lapstore.de/a.php/shop/lapstore/lang/en/a/76376/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
-                    },
-                    {
-                        "datum":  "2026-12-07 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  349,
-                        "haendler":  "AfB (i5-8400T/500GB)",
-                        "url":  "https://www.afbshop.de/lenovo-thinkcentre-m720q/de-32.656-b/"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189.99,
-                        "haendler":  "Klarna/geizhals Bestpreis",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "gebraucht",
-                        "preis":  146.19,
-                        "haendler":  "Kleinanzeigen Gelsenkirchen (privat, 140 + 6,19 Versand)",
-                        "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "gebraucht",
-                        "preis":  159.9,
-                        "haendler":  "Kleinanzeigen Bremen (privat, 150 + 9,90 Versand, mit Kuehler)",
-                        "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-armor-lite-v5-kuehler/3594310119-228-42"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  298.97,
-                        "haendler":  "Klarna Bestpreis (Snapshot)",
-                        "url":  "https://www.klarna.com/de/shopping/pl/cl10012/3390963578/Single-Board-Computer/Raspberry-Pi-5-B-16GB/"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  228.25,
-                        "haendler":  "eBay Click it Remarketing (i5-8500T/256GB, unverifiziert)",
-                        "url":  "https://www.ebay.de/itm/388978836729"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  301.99,
-                        "haendler":  "refurbed (i5-8400T/512GB)",
-                        "url":  "https://www.refurbed.de/p/lenovo-thinkcentre-m720q-tiny/51145/"
-                    },
-                    {
-                        "datum":  "2026-12-09 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  249.9,
-                        "haendler":  "eBay (i5-9500T/256GB)",
-                        "url":  "https://www.ebay.de/itm/147655007790"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189,
-                        "haendler":  "geizhals Bestpreis",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "refurbished",
-                        "preis":  175.65,
-                        "haendler":  "BerryBase B-Ware (Retoure)",
-                        "url":  "https://www.berrybase.de/en/raspberry-pi-5-8gb-ram-b-ware"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  342.9,
-                        "haendler":  "geizhals Bestpreis (Snapshot 26.11.)",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  252.49,
-                        "haendler":  "Kleinanzeigen Dortmund (privat, Zustand neu, 250 VB + ab 2,49 Versand)",
-                        "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-16gb/3590304594-228-1111"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  199.9,
-                        "haendler":  "eBay (i5-8400T/256GB, zzgl. Versand, unverifiziert)",
-                        "url":  "https://www.ebay.de/itm/235532710512"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  269,
-                        "haendler":  "eBay (i5-9400T/512GB)",
-                        "url":  "https://www.ebay.de/itm/168585349196"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  273.9,
-                        "haendler":  "eBay (i5-9400T/256GB)",
-                        "url":  "https://www.ebay.de/itm/167517774182"
-                    },
-                    {
-                        "datum":  "2026-12-10 12:00",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  299,
-                        "haendler":  "Lapstore (i5-8400T/256GB)",
-                        "url":  "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189,
-                        "haendler":  "geizhals Bestpreis",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "refurbished",
-                        "preis":  175.65,
-                        "haendler":  "BerryBase B-Ware (Retoure)",
-                        "url":  "https://www.berrybase.de/en/raspberry-pi-5-8gb-ram-b-ware"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  375,
-                        "haendler":  "eBay (Set, neu)",
-                        "url":  "https://www.ebay.de/itm/117562190747"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  249,
-                        "haendler":  "eBay (i5-9400T/128GB, ohne OS, gewerblich)",
-                        "url":  "https://www.ebay.de/itm/226798601658"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  249.9,
-                        "haendler":  "eBay (i5-9500T/256GB)",
-                        "url":  "https://www.ebay.de/itm/147655007790"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  273.9,
-                        "haendler":  "eBay (i5-9400T/256GB)",
-                        "url":  "https://www.ebay.de/itm/167517774182"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  254.15,
-                        "haendler":  "Lapstore (16GB/256GB, Gehaeusegebrauchsspuren)",
-                        "url":  "https://www.lapstore.de/f.php/shop/lapstore/f/487/lang/en/kw/Lenovo-ThinkCentre/"
-                    },
-                    {
-                        "datum":  "2026-12-11 16:50",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  299,
-                        "haendler":  "Lapstore (i5-8400T/256GB)",
-                        "url":  "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "neu",
-                        "preis":  189,
-                        "haendler":  "geizhals Bestpreis (Welectron)",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "pi5-8gb",
-                        "zustand":  "gebraucht",
-                        "preis":  155,
-                        "haendler":  "Kleinanzeigen Duesseldorf (privat, neu/ungeoeffnet, Direkt kaufen, zzgl. Versand, unverifiziert)",
-                        "url":  "https://www.kleinanzeigen.de/s-raspberry-pi-5-8gb/k0"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "neu",
-                        "preis":  404.95,
-                        "haendler":  "geizhals Bestpreis (Snapshot 30.11.)",
-                        "url":  "https://geizhals.de/raspberry-pi-5-modell-b-a3383358.html"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "pi5-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  104.89,
-                        "haendler":  "Kleinanzeigen Zeitz (abgelaufen)",
-                        "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-computer-16gb-ram-offizielles-5-1v-netzteil/3276886140-225-2324"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  210,
-                        "haendler":  "eBay (i5-8400T/500GB, zzgl. Versand, unverifiziert)",
-                        "url":  "https://www.ebay.de/itm/168799202899"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  249.9,
-                        "haendler":  "eBay (i5-9500T/256GB)",
-                        "url":  "https://www.ebay.de/itm/147655007790"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "gebraucht",
-                        "preis":  269,
-                        "haendler":  "eBay (i5-9400T/512GB)",
-                        "url":  "https://www.ebay.de/itm/168585349196"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  299,
-                        "haendler":  "Lapstore (i5-8400T/256GB)",
-                        "url":  "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
-                    },
-                    {
-                        "datum":  "2026-12-12 23:15",
-                        "produkt":  "m720q-16gb",
-                        "zustand":  "refurbished",
-                        "preis":  319,
-                        "haendler":  "Backmarket (i5/256GB)",
-                        "url":  "https://www.backmarket.de/de-de/p/lenovo-thinkcentre-m720q-tiny-core-i5-17-ghz-ssd-256-gb-ram-16-gb/636ae998-84d1-46e0-a478-1f5d58a12a37"
-                    }
-                ],
-    "gemeldet":  [
-                     {
-                         "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004",
-                         "preis":  146.19,
-                         "datum":  "2026-12-09",
-                         "stufe":  "knaller"
-                     },
-                     {
-                         "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-armor-lite-v5-kuehler/3594310119-228-42",
-                         "preis":  159.9,
-                         "datum":  "2026-12-09",
-                         "stufe":  "angebot"
-                     },
-                     {
-                         "url":  "https://www.ebay.de/itm/388978836729",
-                         "preis":  228.25,
-                         "datum":  "2026-12-09",
-                         "stufe":  "angebot"
-                     },
-                     {
-                         "url":  "https://www.ebay.de/itm/235532710512",
-                         "preis":  199.9,
-                         "datum":  "2026-12-07",
-                         "stufe":  "angebot"
-                     },
-                     {
-                         "url":  "https://www.ebay.de/itm/168799202899",
-                         "preis":  210,
-                         "datum":  "2026-12-06",
-                         "stufe":  "angebot"
-                     },
-                     {
-                         "url":  "https://www.ebay.de/itm/137317811736",
-                         "preis":  210,
-                         "datum":  "2026-12-06",
-                         "stufe":  "angebot"
-                     },
-                     {
-                         "url":  "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-16gb/3590304594-228-1111",
-                         "preis":  252.49,
-                         "datum":  "2026-12-10",
-                         "stufe":  "knaller"
-                     }
-                 ]
+    "verlauf": [
+        {
+            "datum": "2026-12-05 11:30",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189.99,
+            "haendler": "voelkner (via geizhals, versandkostenfrei)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-05 11:30",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 415.9,
+            "haendler": "BerryBase (versandkostenfrei ab 200 EUR)",
+            "url": "https://www.berrybase.de/raspberry-pi-5-16gb-ram"
+        },
+        {
+            "datum": "2026-12-05 11:30",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 308.99,
+            "haendler": "refurbed (neXchance_IT, i5-8400T/512GB)",
+            "url": "https://www.refurbed.de/p/lenovo-thinkcentre-m720q-tiny/51145/"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189,
+            "haendler": "geizhals Bestpreis",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "gebraucht",
+            "preis": 170,
+            "haendler": "eBay (Slowenien, 150 + ca. 20 Versand, Preisvorschlag)",
+            "url": "https://www.ebay.de/itm/137962728514"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "gebraucht",
+            "preis": 145,
+            "haendler": "Kleinanzeigen Brachttal (abgelaufen)",
+            "url": "https://www.kleinanzeigen.de/s-anzeige/2-raspberry-pi-5-mit-8-gb-ram/3464369721-228-4874"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 329,
+            "haendler": "geizhals Bestpreis",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3383358.html"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 210,
+            "haendler": "eBay (i5-8400T/500GB, zzgl. Versand, unverifiziert)",
+            "url": "https://www.ebay.de/itm/168799202899"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 210,
+            "haendler": "eBay (i3/256GB+1TB, zzgl. Versand, unverifiziert)",
+            "url": "https://www.ebay.de/itm/137317811736"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 249.9,
+            "haendler": "eBay (i5-9500T/256GB)",
+            "url": "https://www.ebay.de/itm/147655007790"
+        },
+        {
+            "datum": "2026-12-06 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 299,
+            "haendler": "Lapstore (i5-8400T/256GB)",
+            "url": "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189.99,
+            "haendler": "geizhals/Klarna Bestpreis",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "gebraucht",
+            "preis": 155,
+            "haendler": "Kleinanzeigen (neu versiegelt, privat, zzgl. Versand)",
+            "url": "https://www.kleinanzeigen.de/s-raspberry-pi-5-8gb/k0"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 342.9,
+            "haendler": "geizhals Bestpreis (Snapshot 26.11.)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 199.9,
+            "haendler": "eBay (i5-8400T/256GB, ohne Antenne, zzgl. Versand, unverifiziert)",
+            "url": "https://www.ebay.de/itm/235532710512"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 269,
+            "haendler": "eBay (i5-9400T/512GB)",
+            "url": "https://www.ebay.de/itm/168585349196"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 299,
+            "haendler": "Lapstore (i5-8400T/256GB)",
+            "url": "https://www.lapstore.de/a.php/shop/lapstore/lang/en/a/76376/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
+        },
+        {
+            "datum": "2026-12-07 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 349,
+            "haendler": "AfB (i5-8400T/500GB)",
+            "url": "https://www.afbshop.de/lenovo-thinkcentre-m720q/de-32.656-b/"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189.99,
+            "haendler": "Klarna/geizhals Bestpreis",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "gebraucht",
+            "preis": 146.19,
+            "haendler": "Kleinanzeigen Gelsenkirchen (privat, 140 + 6,19 Versand)",
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "gebraucht",
+            "preis": 159.9,
+            "haendler": "Kleinanzeigen Bremen (privat, 150 + 9,90 Versand, mit Kuehler)",
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-armor-lite-v5-kuehler/3594310119-228-42"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 298.97,
+            "haendler": "Klarna Bestpreis (Snapshot)",
+            "url": "https://www.klarna.com/de/shopping/pl/cl10012/3390963578/Single-Board-Computer/Raspberry-Pi-5-B-16GB/"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 228.25,
+            "haendler": "eBay Click it Remarketing (i5-8500T/256GB, unverifiziert)",
+            "url": "https://www.ebay.de/itm/388978836729"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 301.99,
+            "haendler": "refurbed (i5-8400T/512GB)",
+            "url": "https://www.refurbed.de/p/lenovo-thinkcentre-m720q-tiny/51145/"
+        },
+        {
+            "datum": "2026-12-09 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 249.9,
+            "haendler": "eBay (i5-9500T/256GB)",
+            "url": "https://www.ebay.de/itm/147655007790"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189,
+            "haendler": "geizhals Bestpreis",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "pi5-8gb",
+            "zustand": "refurbished",
+            "preis": 175.65,
+            "haendler": "BerryBase B-Ware (Retoure)",
+            "url": "https://www.berrybase.de/en/raspberry-pi-5-8gb-ram-b-ware"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 342.9,
+            "haendler": "geizhals Bestpreis (Snapshot 26.11.)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "pi5-16gb",
+            "zustand": "gebraucht",
+            "preis": 252.49,
+            "haendler": "Kleinanzeigen Dortmund (privat, Zustand neu, 250 VB + ab 2,49 Versand)",
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-16gb/3590304594-228-1111"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 199.9,
+            "haendler": "eBay (i5-8400T/256GB, zzgl. Versand, unverifiziert)",
+            "url": "https://www.ebay.de/itm/235532710512"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 269,
+            "haendler": "eBay (i5-9400T/512GB)",
+            "url": "https://www.ebay.de/itm/168585349196"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 273.9,
+            "haendler": "eBay (i5-9400T/256GB)",
+            "url": "https://www.ebay.de/itm/167517774182"
+        },
+        {
+            "datum": "2026-12-10 12:00",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 299,
+            "haendler": "Lapstore (i5-8400T/256GB)",
+            "url": "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189,
+            "haendler": "geizhals Bestpreis",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "pi5-8gb",
+            "zustand": "refurbished",
+            "preis": 175.65,
+            "haendler": "BerryBase B-Ware (Retoure)",
+            "url": "https://www.berrybase.de/en/raspberry-pi-5-8gb-ram-b-ware"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 375,
+            "haendler": "eBay (Set, neu)",
+            "url": "https://www.ebay.de/itm/117562190747"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 249,
+            "haendler": "eBay (i5-9400T/128GB, ohne OS, gewerblich)",
+            "url": "https://www.ebay.de/itm/226798601658"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 249.9,
+            "haendler": "eBay (i5-9500T/256GB)",
+            "url": "https://www.ebay.de/itm/147655007790"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 273.9,
+            "haendler": "eBay (i5-9400T/256GB)",
+            "url": "https://www.ebay.de/itm/167517774182"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 254.15,
+            "haendler": "Lapstore (16GB/256GB, Gehaeusegebrauchsspuren)",
+            "url": "https://www.lapstore.de/f.php/shop/lapstore/f/487/lang/en/kw/Lenovo-ThinkCentre/"
+        },
+        {
+            "datum": "2026-12-11 16:50",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 299,
+            "haendler": "Lapstore (i5-8400T/256GB)",
+            "url": "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189,
+            "haendler": "geizhals Bestpreis (Welectron)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "pi5-8gb",
+            "zustand": "gebraucht",
+            "preis": 155,
+            "haendler": "Kleinanzeigen Duesseldorf (privat, neu/ungeoeffnet, Direkt kaufen, zzgl. Versand, unverifiziert)",
+            "url": "https://www.kleinanzeigen.de/s-raspberry-pi-5-8gb/k0"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 404.95,
+            "haendler": "geizhals Bestpreis (Snapshot 30.11.)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3383358.html"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "pi5-16gb",
+            "zustand": "gebraucht",
+            "preis": 104.89,
+            "haendler": "Kleinanzeigen Zeitz (abgelaufen)",
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-computer-16gb-ram-offizielles-5-1v-netzteil/3276886140-225-2324"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 210,
+            "haendler": "eBay (i5-8400T/500GB, zzgl. Versand, unverifiziert)",
+            "url": "https://www.ebay.de/itm/168799202899"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 249.9,
+            "haendler": "eBay (i5-9500T/256GB)",
+            "url": "https://www.ebay.de/itm/147655007790"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 269,
+            "haendler": "eBay (i5-9400T/512GB)",
+            "url": "https://www.ebay.de/itm/168585349196"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 299,
+            "haendler": "Lapstore (i5-8400T/256GB)",
+            "url": "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
+        },
+        {
+            "datum": "2026-12-12 23:15",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 319,
+            "haendler": "Backmarket (i5/256GB)",
+            "url": "https://www.backmarket.de/de-de/p/lenovo-thinkcentre-m720q-tiny-core-i5-17-ghz-ssd-256-gb-ram-16-gb/636ae998-84d1-46e0-a478-1f5d58a12a37"
+        },
+        {
+            "datum": "2026-12-12 23:20",
+            "produkt": "pi5-8gb",
+            "zustand": "neu",
+            "preis": 189,
+            "haendler": "geizhals Bestpreis (BerryBase 189)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+        },
+        {
+            "datum": "2026-12-12 23:20",
+            "produkt": "pi5-8gb",
+            "zustand": "refurbished",
+            "preis": 175.65,
+            "haendler": "BerryBase B-Ware (Retoure)",
+            "url": "https://www.berrybase.de/en/raspberry-pi-5-8gb-ram-b-ware"
+        },
+        {
+            "datum": "2026-12-12 23:20",
+            "produkt": "pi5-16gb",
+            "zustand": "neu",
+            "preis": 342.9,
+            "haendler": "geizhals/BerryBase Bundle (Snapshot)",
+            "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
+        },
+        {
+            "datum": "2026-12-12 23:20",
+            "produkt": "m720q-16gb",
+            "zustand": "refurbished",
+            "preis": 299,
+            "haendler": "Lapstore (i5-8400T/256GB)",
+            "url": "https://www.lapstore.de/a.php/shop/lapstore/lang/de/a/92209/kw/Lenovo-ThinkCentre-M720q-Tiny-10TA/"
+        },
+        {
+            "datum": "2026-12-12 23:20",
+            "produkt": "m720q-16gb",
+            "zustand": "gebraucht",
+            "preis": 210,
+            "haendler": "eBay (i5-8400T/500GB, zzgl. Versand, unverifiziert)",
+            "url": "https://www.ebay.de/itm/168799202899"
+        }
+    ],
+    "gemeldet": [
+        {
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004",
+            "preis": 146.19,
+            "datum": "2026-12-09",
+            "stufe": "knaller"
+        },
+        {
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-armor-lite-v5-kuehler/3594310119-228-42",
+            "preis": 159.9,
+            "datum": "2026-12-09",
+            "stufe": "angebot"
+        },
+        {
+            "url": "https://www.ebay.de/itm/388978836729",
+            "preis": 228.25,
+            "datum": "2026-12-09",
+            "stufe": "angebot"
+        },
+        {
+            "url": "https://www.ebay.de/itm/235532710512",
+            "preis": 199.9,
+            "datum": "2026-12-07",
+            "stufe": "angebot"
+        },
+        {
+            "url": "https://www.ebay.de/itm/168799202899",
+            "preis": 210,
+            "datum": "2026-12-06",
+            "stufe": "angebot"
+        },
+        {
+            "url": "https://www.ebay.de/itm/137317811736",
+            "preis": 210,
+            "datum": "2026-12-06",
+            "stufe": "angebot"
+        },
+        {
+            "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-16gb/3590304594-228-1111",
+            "preis": 252.49,
+            "datum": "2026-12-10",
+            "stufe": "knaller"
+        }
+    ]
 }
