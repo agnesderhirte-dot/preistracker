@@ -479,6 +479,38 @@
    "preis": 250,
    "haendler": "Kleinanzeigen Dortmund (privat, VB)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-16gb/3590304594-228-1111"
+  },
+  {
+   "datum": "2026-12-13 18:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 146.19,
+   "haendler": "Kleinanzeigen Gelsenkirchen (privat, 140+6,19 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004"
+  },
+  {
+   "datum": "2026-12-13 18:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 149,
+   "haendler": "Kleinanzeigen Aachen-Brand (privat, nur Abholung, mit Netzteil+Gehaeuse)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+  },
+  {
+   "datum": "2026-12-13 18:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 172,
+   "haendler": "eBay (512GB SSD, M.2 HAT, Netzteil; unverifiziert)",
+   "url": "https://www.ebay.de/itm/128057980809"
+  },
+  {
+   "datum": "2026-12-13 18:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 250,
+   "haendler": "Kleinanzeigen Dortmund (VB, neu)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-16gb/3590304594-228-1111"
   }
  ],
  "gemeldet": [
@@ -527,6 +559,12 @@
   {
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004",
    "preis": 146.19,
+   "datum": "2026-12-13",
+   "stufe": "angebot"
+  },
+  {
+   "url": "https://www.ebay.de/itm/128057980809",
+   "preis": 172,
    "datum": "2026-12-13",
    "stufe": "angebot"
   }
