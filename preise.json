@@ -623,6 +623,38 @@
    "preis": 200,
    "haendler": "Kleinanzeigen Dresden (Set mit Gehaeuse+NVMe, Details unklar)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-set-mit-gehaeuse-nvme-zubehoer/3597755714-228-20952"
+  },
+  {
+   "datum": "2026-12-15 09:10",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 146.19,
+   "haendler": "Kleinanzeigen Gelsenkirchen (140+6,19 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004"
+  },
+  {
+   "datum": "2026-12-15 09:10",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 149,
+   "haendler": "Kleinanzeigen Aachen-Brand (privat, nur Abholung, Netzteil+Gehaeuse mit Luefter)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+  },
+  {
+   "datum": "2026-12-15 09:10",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 200,
+   "haendler": "Kleinanzeigen Dresden (Set mit Gehaeuse+NVMe, Details unklar)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-set-mit-gehaeuse-nvme-zubehoer/3597755714-228-20952"
+  },
+  {
+   "datum": "2026-12-15 09:10",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 182.49,
+   "haendler": "Kleinanzeigen Reichenberg (privat, 180 VB + 2,49 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-mit-16gb-ram-32gb-sd-karte/3599390122-225-7690"
   }
  ],
  "gemeldet": [
