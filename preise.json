@@ -815,6 +815,46 @@
    "preis": 300,
    "haendler": "Kleinanzeigen Hof (VB, Active Cooler)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-16 10:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 146.19,
+   "haendler": "Kleinanzeigen Gelsenkirchen (bereits gemeldet)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004"
+  },
+  {
+   "datum": "2026-12-16 10:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 155,
+   "haendler": "Kleinanzeigen (VB, Aktivkuehler, Versand nicht erkennbar)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-mit-aktivkuehler/3595886373-228-8827"
+  },
+  {
+   "datum": "2026-12-16 10:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 175,
+   "haendler": "Kleinanzeigen Aachen-Mitte (privat, zzgl. Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-neu-in-ovp/3598781965-228-1925"
+  },
+  {
+   "datum": "2026-12-16 10:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 220,
+   "haendler": "Kleinanzeigen Aichtal (NVMe, Luefter, Gehaeuse; SSD-Groesse unklar)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-set-mit-nvme-modul-luefter-und-gehaeuse/3597395835-228-8894"
+  },
+  {
+   "datum": "2026-12-16 10:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 300,
+   "haendler": "Kleinanzeigen Hof (VB, Active Cooler)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
   }
  ],
  "gemeldet": [
