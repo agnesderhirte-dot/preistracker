@@ -855,6 +855,62 @@
    "preis": 300,
    "haendler": "Kleinanzeigen Hof (VB, Active Cooler)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 146.19,
+   "haendler": "Kleinanzeigen Gelsenkirchen (140+6,19 Versand, bereits gemeldet)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb/3594682388-228-1004"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 149,
+   "haendler": "Kleinanzeigen Aachen-Brand (nur Abholung)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 175,
+   "haendler": "Kleinanzeigen Aachen-Mitte (privat, zzgl. Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-neu-in-ovp/3598781965-228-1925"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 189,
+   "haendler": "geizhals Welectron (Snapshot, Seite 403)",
+   "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 153,
+   "haendler": "eBay 128GB SSD+HAT+Netzteil+Kuehler (abgelaufen, verkauft)",
+   "url": "https://www.ebay.de/itm/128057979870"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 220,
+   "haendler": "Kleinanzeigen Aichtal (NVMe, Luefter, Gehaeuse; SSD-Groesse unklar)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/luefter-und-gehaeuse/3597395835-228-8894"
+  },
+  {
+   "datum": "2026-12-16 13:10",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 182.49,
+   "haendler": "Kleinanzeigen Reichenberg (bereits gemeldet)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gb-ram-32gb-sd-karte/3599390122-225-7690"
   }
  ],
  "gemeldet": [
