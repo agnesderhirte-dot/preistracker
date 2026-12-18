@@ -1719,6 +1719,62 @@
    "preis": 140,
    "haendler": "Kleinanzeigen Nordhausen Samsung PM9B1 / Geesthacht Kioxia (Versand moeglich)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3594964151-225-612"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 149,
+   "haendler": "Kleinanzeigen Aachen-Brand (nur Abholung)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 156.19,
+   "haendler": "Kleinanzeigen Essen (inkl. 6,19 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-top-zustand/3601861510-228-2029"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 189,
+   "haendler": "Welectron (Gratisversand)",
+   "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 210,
+   "haendler": "Kleinanzeigen Wuppertal (Versand unklar, NVMe-Erweiterung)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3601712942-228-1578"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 270,
+   "haendler": "Kleinanzeigen Pewsum (VB, zzgl. Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram/3601901565-228-27383"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 47.49,
+   "haendler": "Kleinanzeigen Gechingen WD SN530 (privat, 45 VB + 2,49 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/western-digital-512-gb-ssd-sn530-nvme-m-2-2230/3602394650-225-8399"
+  },
+  {
+   "datum": "2026-12-18 16:05",
+   "produkt": "ssd2230-1tb",
+   "zustand": "gebraucht",
+   "preis": 140,
+   "haendler": "Kleinanzeigen Nordhausen Samsung PM9B1 / Geesthacht Kioxia (Versand moeglich)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3594964151-225-612"
   }
  ],
  "gemeldet": [
@@ -1780,6 +1836,12 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-mit-16gb-ram-32gb-sd-karte/3599390122-225-7690",
    "preis": 182.49,
    "datum": "2026-12-14",
+   "stufe": "angebot"
+  },
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/western-digital-512-gb-ssd-sn530-nvme-m-2-2230/3602394650-225-8399",
+   "preis": 47.49,
+   "datum": "2026-12-18",
    "stufe": "angebot"
   }
  ]
