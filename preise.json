@@ -1823,6 +1823,62 @@
    "preis": 415.9,
    "haendler": "BerryBase (Gratisversand)",
    "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3383358.html"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 149,
+   "haendler": "Kleinanzeigen Aachen-Brand (nur Abholung)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 156.19,
+   "haendler": "Kleinanzeigen Essen (150 + 6,19 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-top-zustand/3601861510-228-2029"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 189,
+   "haendler": "Welectron (Gratisversand)",
+   "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 255,
+   "haendler": "Kleinanzeigen Hofheim (VB, 250GB NVMe, Active Cooler, PoE-HAT, zzgl. Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-poe-nvme-active-cooler/3601946621-228-4810"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 300,
+   "haendler": "Kleinanzeigen Hof (VB, Active Cooler, zzgl. Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 47.49,
+   "haendler": "Kleinanzeigen Gechingen WD SN530 (privat, 45 VB + 2,49 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/western-digital-512-gb-ssd-sn530-nvme-m-2-2230/3602394650-225-8399"
+  },
+  {
+   "datum": "2026-12-18 19:05",
+   "produkt": "ssd2230-1tb",
+   "zustand": "gebraucht",
+   "preis": 140,
+   "haendler": "Kleinanzeigen Geesthacht Kioxia 135 + 5 Versand",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3602530492-225-612"
   }
  ],
  "gemeldet": [
