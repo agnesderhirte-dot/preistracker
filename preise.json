@@ -1983,6 +1983,54 @@
    "preis": 427.84,
    "haendler": "Mindfactory (Full Kit, Gratisversand)",
    "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
+  },
+  {
+   "datum": "2026-12-19 07:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 146.19,
+   "haendler": "Kleinanzeigen Linden Westerwald (140 + ca. 6,19 Versand geschaetzt)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-mit-8-gb-ram/3602654752-225-23563"
+  },
+  {
+   "datum": "2026-12-19 07:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 189,
+   "haendler": "Welectron/berrybase (Welectron Gratisversand)",
+   "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
+  },
+  {
+   "datum": "2026-12-19 07:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 210,
+   "haendler": "Kleinanzeigen Wuppertal 8GB + NVMe-Erweiterung (SSD-Groesse unklar, Versand unklar)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3601712942-228-1578"
+  },
+  {
+   "datum": "2026-12-19 07:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 300,
+   "haendler": "Kleinanzeigen Hof (VB, Active Cooler, zzgl. Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-19 07:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 47.49,
+   "haendler": "Kleinanzeigen Gechingen WD SN530 (45 VB + 2,49 Versand)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/western-digital-512-gb-ssd-sn530-nvme-m-2-2230/3602394650-225-8399"
+  },
+  {
+   "datum": "2026-12-19 07:05",
+   "produkt": "ssd2230-1tb",
+   "zustand": "gebraucht",
+   "preis": 140,
+   "haendler": "Kleinanzeigen Geesthacht Kioxia 135 + 5 Versand",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3602530492-225-612"
   }
  ],
  "gemeldet": [
