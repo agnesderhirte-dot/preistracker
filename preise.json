@@ -2711,6 +2711,46 @@
    "preis": 140,
    "haendler": "Kleinanzeigen Geesthacht Kioxia 135 + 5",
    "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3602530492-225-612"
+  },
+  {
+   "datum": "2026-12-20 22:05",
+   "produkt": "pi5-16gb",
+   "zustand": "neu",
+   "preis": 147.69,
+   "haendler": "Kleinanzeigen Berlin-Mitte (privat, Kit 140 + 7,69, Netzteil/Cooler/Gehaeuse/SD)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-kit-neu-unbenutzt-netzteil-gehaeuse-sd-ovp/3604627994-168-3520"
+  },
+  {
+   "datum": "2026-12-20 22:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 105.9,
+   "haendler": "Kleinanzeigen Wismar (96 VB + 9,90)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-arm/3604016190-228-229"
+  },
+  {
+   "datum": "2026-12-20 22:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 210,
+   "haendler": "Kleinanzeigen Wuppertal (SSD-Groesse unklar)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3604231802-168-1578"
+  },
+  {
+   "datum": "2026-12-20 22:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 51.19,
+   "haendler": "Kleinanzeigen Hamburg Kioxia BG5 (45 + 6,19)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-bg5-512gb-ssd-nvme-pcie-4-0-m-2-2230-gesundheit-93-/3604443028-225-9423"
+  },
+  {
+   "datum": "2026-12-20 22:05",
+   "produkt": "ssd2230-1tb",
+   "zustand": "gebraucht",
+   "preis": 140,
+   "haendler": "Kleinanzeigen Geesthacht Kioxia 135 + 5",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3602530492-225-612"
   }
  ],
  "gemeldet": [
@@ -2819,6 +2859,12 @@
   {
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-arm/3604016190-228-229",
    "preis": 105.9,
+   "datum": "2026-12-20",
+   "stufe": "knaller"
+  },
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-kit-neu-unbenutzt-netzteil-gehaeuse-sd-ovp/3604627994-168-3520",
+   "preis": 147.69,
    "datum": "2026-12-20",
    "stufe": "knaller"
   }
