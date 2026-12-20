@@ -1,0 +1,33 @@
+name: vorfilter
+# Prueft Kleinanzeigen ohne KI. Nur wenn es einen neuen Knaller-Kandidaten gibt,
+# wird kandidaten.txt committet; das loest den Claude-Scam-Check aus.
+on:
+  schedule:
+    - cron: "*/20 5-22 * * *"   # alle 20 Min., ca. 6-23 Uhr deutscher Zeit
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: vorfilter
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vorfilter
+        run: node vorfilter.js | tee /tmp/ausgabe.txt
+      - name: Kandidaten melden
+        run: |
+          git checkout -- preise.json
+          grep '^KANDIDAT ' /tmp/ausgabe.txt | sort > /tmp/neu.txt || true
+          if grep -q 'FETCH-FEHLER\|SKRIPT-FEHLER' /tmp/ausgabe.txt; then echo "::warning::$(grep 'FEHLER' /tmp/ausgabe.txt)"; fi
+          if [ -s /tmp/neu.txt ] && ! cmp -s /tmp/neu.txt kandidaten.txt; then
+            cp /tmp/neu.txt kandidaten.txt
+            git config user.name "preistracker-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add kandidaten.txt
+            git commit -m "Neue Knaller-Kandidaten"
+            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+          else
+            echo "Keine neuen Kandidaten"
+          fi
