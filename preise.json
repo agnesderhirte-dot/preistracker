@@ -2565,7 +2565,7 @@
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
    "preis": 250,
-   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP, Versand moeglich",
+   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP, Versand moeglich (abgelaufen)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-sbc-ovp-pc/3603807110-228-1596"
   },
   {
@@ -2613,7 +2613,7 @@
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
    "preis": 250,
-   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP",
+   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP (abgelaufen)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-sbc-ovp-pc/3603807110-228-1596"
   },
   {
@@ -2669,7 +2669,7 @@
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
    "preis": 250,
-   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP, zzgl. Versand",
+   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP, zzgl. Versand (abgelaufen)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-sbc-ovp-pc/3603807110-228-1596"
   },
   {
@@ -2693,7 +2693,7 @@
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
    "preis": 250,
-   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP, zzgl. Versand",
+   "haendler": "Kleinanzeigen Halle (Westfalen) 16GB OVP, zzgl. Versand (abgelaufen)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-sbc-ovp-pc/3603807110-228-1596"
   },
   {
@@ -2751,6 +2751,14 @@
    "preis": 140,
    "haendler": "Kleinanzeigen Geesthacht Kioxia 135 + 5",
    "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3602530492-225-612"
+  },
+  {
+   "datum": "2026-12-20 18:12",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 300,
+   "haendler": "Kleinanzeigen Hof (Saale) 16GB + Active Cooler, VB, zzgl. Versand",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
   }
  ],
  "gemeldet": [
