@@ -516,7 +516,7 @@
    "datum": "2026-12-13 18:58",
    "produkt": "pi5-16gb",
    "zustand": "neu",
-   "preis": 353.0,
+   "preis": 353,
    "haendler": "geizhals Welectron Cooler Kit (Snapshot 18.10.)",
    "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
   },
@@ -524,7 +524,7 @@
    "datum": "2026-12-13 18:58",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 350.0,
+   "preis": 350,
    "haendler": "eBay privat, Pironman 5 Max + 512GB NVMe (abgelaufen)",
    "url": "https://www.ebay.de/itm/168884675257"
   },
@@ -532,7 +532,7 @@
    "datum": "2026-12-13 18:58",
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
-   "preis": 459.0,
+   "preis": 459,
    "haendler": "eBay privat, AI Kit Hailo-8L (abgelaufen)",
    "url": "https://www.ebay.de/itm/157838367330"
   },
@@ -580,7 +580,7 @@
    "datum": "2026-12-14 09:15",
    "produkt": "pi5-16gb",
    "zustand": "neu",
-   "preis": 375.0,
+   "preis": 375,
    "haendler": "eBay privat Geisingen (Set NEU mit SD+Kabel, ohne Kuehler/SSD)",
    "url": "https://www.ebay.de/itm/117562190747"
   },
@@ -588,7 +588,7 @@
    "datum": "2026-12-14 09:15",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 172.0,
+   "preis": 172,
    "haendler": "eBay privat Muenchen, 512GB SSD+HAT+Netzteil+Kuehler, Auktion beendet 07.09. (abgelaufen)",
    "url": "https://www.ebay.de/itm/128057980809"
   },
@@ -596,7 +596,7 @@
    "datum": "2026-12-14 09:15",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 153.0,
+   "preis": 153,
    "haendler": "eBay privat Muenchen, 128GB SSD+HAT+Netzteil+Kuehler, Auktion beendet 07.09. (abgelaufen)",
    "url": "https://www.ebay.de/itm/128057979870"
   },
@@ -668,7 +668,7 @@
    "datum": "2026-12-15 09:25",
    "produkt": "pi5-8gb",
    "zustand": "neu",
-   "preis": 175.0,
+   "preis": 175,
    "haendler": "Kleinanzeigen Aachen-Mitte (privat, neu OVP, Direkt kaufen, zzgl. Versand)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-neu-in-ovp/3598781965-228-1925"
   },
@@ -684,7 +684,7 @@
    "datum": "2026-12-15 09:25",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 200.0,
+   "preis": 200,
    "haendler": "Kleinanzeigen Dresden (Gehaeuse+NVMe, Direkt kaufen, SSD-Groesse unklar)",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-set-mit-gehaeuse-nvme-zubehoer/3597755714-228-20952"
   },
@@ -716,7 +716,7 @@
    "datum": "2026-12-15 19:05",
    "produkt": "pi5-8gb",
    "zustand": "neu",
-   "preis": 189.0,
+   "preis": 189,
    "haendler": "geizhals Welectron (versandfrei)",
    "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
   },
@@ -1140,7 +1140,7 @@
    "datum": "2026-12-17 09:15",
    "produkt": "pi5-16gb",
    "zustand": "neu",
-   "preis": 375.0,
+   "preis": 375,
    "haendler": "eBay privat Geisingen (Set ohne SSD, VB, Versand unklar, Stand 14.12.)",
    "url": "https://www.ebay.de/itm/117562190747"
   },
@@ -1156,7 +1156,7 @@
    "datum": "2026-12-17 09:15",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 350.0,
+   "preis": 350,
    "haendler": "eBay privat NRW Pironman 5 Max 512GB (abgelaufen)",
    "url": "https://www.ebay.de/itm/168884675257"
   },
@@ -1164,7 +1164,7 @@
    "datum": "2026-12-17 09:15",
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
-   "preis": 306.0,
+   "preis": 306,
    "haendler": "eBay privat Stuttgart Pironman 250GB (abgelaufen)",
    "url": "https://www.ebay.de/itm/168868862523"
   },
@@ -2759,6 +2759,78 @@
    "preis": 300,
    "haendler": "Kleinanzeigen Hof (Saale) 16GB + Active Cooler, VB, zzgl. Versand",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "pi5-16gb",
+   "zustand": "neu",
+   "preis": 256,
+   "haendler": "Kleinanzeigen 33790 Halle (Westfalen)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-sbc-ovp-pc/3603807110-228-1596"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 306,
+   "haendler": "Kleinanzeigen 95030 Hof (Saale)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 102,
+   "haendler": "Kleinanzeigen 23966 Wismar",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-arm/3604016190-228-229"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 175,
+   "haendler": "Kleinanzeigen 91052 Erlangen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-sofort-verfuegbar-neu-/3604567759-168-6799"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "pi5-8gb-set",
+   "zustand": "neu",
+   "preis": 246,
+   "haendler": "Kleinanzeigen 65719 Hofheim am Taunus",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-250-gb-nvme-poe-aktiver-kuehler/3601946621-228-4810"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 45,
+   "haendler": "Kleinanzeigen 32549 Bad Oeynhausen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ssd-m-2-2242-nvme-512-gb/3602397879-278-1239"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "ssd2230-512",
+   "zustand": "neu",
+   "preis": 70,
+   "haendler": "Kleinanzeigen 50823 Ehrenfeld",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kingspec-ssd-512gb-ne-512-2242-m-2-nvme-pcie-neu-ovp/3588106022-225-981"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "ssd2230-1tb",
+   "zustand": "neu",
+   "preis": 140,
+   "haendler": "Kleinanzeigen 21502 Geesthacht",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-m-2-2230-format-nvme-ssd-pcie-4-steam-deck-rog-ally/3602530492-225-612"
+  },
+  {
+   "datum": "2026-12-20 23:57",
+   "produkt": "ssd2230-1tb",
+   "zustand": "gebraucht",
+   "preis": 145,
+   "haendler": "Kleinanzeigen 99734 Nordhausen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/samsung-pm9b1-m-2-2230-ssd-1tb-mz-9l41t00/3595089239-225-3582"
   }
  ],
  "gemeldet": [
@@ -2876,5 +2948,6 @@
    "datum": "2026-12-20",
    "stufe": "knaller"
   }
- ]
+ ],
+ "geprueft": []
 }
