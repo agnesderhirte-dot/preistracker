@@ -1,5 +1,8 @@
 # Preistracker
 
-Speicher für einen Claude-Cloud-Task, der zweimal täglich Preise für Raspberry Pi 5 (8/16 GB) und Lenovo ThinkCentre M720q (16 GB) prüft und Angebote per ntfy aufs Handy meldet.
+Beobachtet Kleinanzeigen nach Knaller-Preisen für Raspberry Pi 5 (16 GB, 8 GB, 8-GB-Set mit Kühler + NVMe) und M.2-2230/2242-NVMe-SSDs (512 GB, 1 TB).
 
-- `preise.json`: Preisverlauf (60 Tage) und bereits gemeldete Angebote. Wird vom Task bei jedem Lauf aktualisiert.
+- `vorfilter.js`: liest die Kleinanzeigen-Suchen ohne KI, sortiert Zubehör und verdächtige Angebote aus und gibt nur Knaller-Kandidaten aus.
+- `.github/workflows/vorfilter.yml`: führt den Vorfilter alle 10 Minuten aus; neue Kandidaten landen in `kandidaten.txt`.
+- Ein neuer Eintrag in `kandidaten.txt` startet einen Claude-Cloud-Task, der die Anzeige auf Scam prüft und echte Knaller per Push-Nachricht meldet.
+- `preise.json`: Preisverlauf (30 Tage), geprüfte und gemeldete Angebote.

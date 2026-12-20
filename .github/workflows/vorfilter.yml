@@ -3,7 +3,7 @@ name: vorfilter
 # wird kandidaten.txt committet; das loest den Claude-Scam-Check aus.
 on:
   schedule:
-    - cron: "*/20 5-22 * * *"   # alle 20 Min., ca. 6-23 Uhr deutscher Zeit
+    - cron: "*/10 * * * *"   # alle 10 Minuten, rund um die Uhr
   workflow_dispatch:
 permissions:
   contents: write
