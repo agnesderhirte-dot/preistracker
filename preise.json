@@ -2927,6 +2927,54 @@
    "preis": 246,
    "haendler": "Kleinanzeigen 65719 Hofheim am Taunus",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-250-gb-nvme-poe-aktiver-kuehler/3601946621-228-4810"
+  },
+  {
+   "datum": "2026-12-21 18:10",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 199.99,
+   "haendler": "eBay conrad_electronic (gratis Versand)",
+   "url": "https://www.ebay.de/itm/298680385514"
+  },
+  {
+   "datum": "2026-12-21 18:10",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 229.9,
+   "haendler": "eBay privat Muenster (Aktivkuehler + NVMe Base ohne SSD, Versand unklar)",
+   "url": "https://www.ebay.de/itm/198873383314"
+  },
+  {
+   "datum": "2026-12-21 18:10",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 399.0,
+   "haendler": "eBay privat 8bit_hobby (abgelaufen)",
+   "url": "https://www.ebay.de/itm/198769016908"
+  },
+  {
+   "datum": "2026-12-21 18:10",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 350.0,
+   "haendler": "eBay privat blueeye5000 (abgelaufen)",
+   "url": "https://www.ebay.de/itm/168884675257"
+  },
+  {
+   "datum": "2026-12-21 18:10",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 306.0,
+   "haendler": "eBay privat nasenalarm (abgelaufen)",
+   "url": "https://www.ebay.de/itm/168868862523"
+  },
+  {
+   "datum": "2026-12-21 18:10",
+   "produkt": "pi5-16gb",
+   "zustand": "neu",
+   "preis": 780.21,
+   "haendler": "eBay VUEC (abgelaufen)",
+   "url": "https://www.ebay.de/itm/205583549106"
   }
  ],
  "gemeldet": [
