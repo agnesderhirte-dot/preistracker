@@ -2948,7 +2948,7 @@
    "datum": "2026-12-21 18:10",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 399.0,
+   "preis": 399,
    "haendler": "eBay privat 8bit_hobby (abgelaufen)",
    "url": "https://www.ebay.de/itm/198769016908"
   },
@@ -2956,7 +2956,7 @@
    "datum": "2026-12-21 18:10",
    "produkt": "pi5-8gb-set",
    "zustand": "gebraucht",
-   "preis": 350.0,
+   "preis": 350,
    "haendler": "eBay privat blueeye5000 (abgelaufen)",
    "url": "https://www.ebay.de/itm/168884675257"
   },
@@ -2964,7 +2964,7 @@
    "datum": "2026-12-21 18:10",
    "produkt": "pi5-16gb",
    "zustand": "gebraucht",
-   "preis": 306.0,
+   "preis": 306,
    "haendler": "eBay privat nasenalarm (abgelaufen)",
    "url": "https://www.ebay.de/itm/168868862523"
   },
@@ -2975,6 +2975,46 @@
    "preis": 780.21,
    "haendler": "eBay VUEC (abgelaufen)",
    "url": "https://www.ebay.de/itm/205583549106"
+  },
+  {
+   "datum": "2026-12-21 20:05",
+   "produkt": "pi5-16gb",
+   "zustand": "neu",
+   "preis": 256,
+   "haendler": "Kleinanzeigen 33790 Halle (Westfalen)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-sbc-ovp-pc/3603807110-228-1596"
+  },
+  {
+   "datum": "2026-12-21 20:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 306,
+   "haendler": "Kleinanzeigen 95030 Hof (Saale)",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-inkl-offiziellem-active-cooler/3598502705-225-7245"
+  },
+  {
+   "datum": "2026-12-21 20:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 102,
+   "haendler": "Kleinanzeigen 23966 Wismar",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-arm/3604016190-228-229"
+  },
+  {
+   "datum": "2026-12-21 20:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 175,
+   "haendler": "Kleinanzeigen 91052 Erlangen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-sofort-verfuegbar-neu-/3604567759-168-6799"
+  },
+  {
+   "datum": "2026-12-21 20:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 210,
+   "haendler": "Kleinanzeigen 42329 Vohwinkel",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3604231802-168-1578"
   }
  ],
  "gemeldet": [
@@ -3093,5 +3133,12 @@
    "stufe": "knaller"
   }
  ],
- "geprueft": []
+ "geprueft": [
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb/3605046702-228-19464",
+   "preis": 115,
+   "datum": "2026-12-21",
+   "ergebnis": "Direkt kaufen abgelehnt, nur Nachricht"
+  }
+ ]
 }
