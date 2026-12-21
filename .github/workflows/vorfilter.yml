@@ -1,9 +1,11 @@
 name: vorfilter
 # Prueft Kleinanzeigen ohne KI. Nur wenn es einen neuen Knaller-Kandidaten gibt,
 # wird kandidaten.txt committet; das loest den Claude-Scam-Check aus.
+# Wechselt der Abrufstatus (OK <-> BLOCKIERT), wird status.txt committet und,
+# falls das Secret NTFY_TOPIC gesetzt ist, eine ntfy-Nachricht geschickt.
 on:
   schedule:
-    - cron: "*/10 * * * *"   # alle 10 Minuten, rund um die Uhr
+    - cron: "*/10 * * * *"   # alle 10 Minuten (GitHub laesst geplante Laeufe oft ausfallen)
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,23 +13,49 @@ concurrency: vorfilter
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Vorfilter
         run: node vorfilter.js | tee /tmp/ausgabe.txt
-      - name: Kandidaten melden
+      - name: Kandidaten und Status melden
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           git checkout -- preise.json
+          git config user.name "preistracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          aenderung=0
           grep '^KANDIDAT ' /tmp/ausgabe.txt | sort > /tmp/neu.txt || true
           if grep -q 'FETCH-FEHLER\|SKRIPT-FEHLER' /tmp/ausgabe.txt; then echo "::warning::$(grep 'FEHLER' /tmp/ausgabe.txt)"; fi
           if [ -s /tmp/neu.txt ] && ! cmp -s /tmp/neu.txt kandidaten.txt; then
             cp /tmp/neu.txt kandidaten.txt
-            git config user.name "preistracker-bot"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add kandidaten.txt
-            git commit -m "Neue Knaller-Kandidaten"
-            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
+            aenderung=1
           else
             echo "Keine neuen Kandidaten"
+          fi
+
+          # Status: nur bei Wechsel zwischen OK und BLOCKIERT melden (TEILWEISE zaehlt als OK)
+          neu=$(grep -oP '^STATUS \K\w+' /tmp/ausgabe.txt || echo FEHLER)
+          [ "$neu" = "TEILWEISE" ] && neu=OK
+          alt=$(cut -d' ' -f1 status.txt 2>/dev/null || echo OK)
+          if [ "$neu" != "$alt" ]; then
+            echo "$neu seit $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')" > status.txt
+            git add status.txt
+            aenderung=1
+            if [ -n "$NTFY_TOPIC" ]; then
+              if [ "$neu" = "OK" ]; then
+                curl -s -m 20 -H "Title: Preistracker laeuft wieder" -H "Tags: white_check_mark" \
+                  -d "Kleinanzeigen ist wieder erreichbar, die Suche laeuft." "https://ntfy.sh/$NTFY_TOPIC" || true
+              else
+                curl -s -m 20 -H "Title: Preistracker blockiert" -H "Priority: high" -H "Tags: warning" \
+                  -d "Kleinanzeigen blockt die automatische Suche gerade (Status: $neu). Bis es wieder geht, kommen keine Knaller-Meldungen." "https://ntfy.sh/$NTFY_TOPIC" || true
+              fi
+            fi
+          fi
+
+          if [ "$aenderung" = 1 ]; then
+            git commit -m "Vorfilter: Kandidaten/Status aktualisiert"
+            git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
           fi

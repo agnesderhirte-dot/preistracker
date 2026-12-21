@@ -86,10 +86,24 @@ function ffVerdacht(ad) {
   return /f\s*&\s*f|freunde|friends|familie|überweisung|vorkasse|western union|krypto|bitcoin|whatsapp|telegram/i.test(ad.text + " " + ad.titel);
 }
 
+const warte = ms => new Promise(r => setTimeout(r, ms));
+
+// Langsam und hoeflich abrufen: Pause zwischen den Seiten, bei 403/429/5xx
+// ein einziger zweiter Versuch nach einer laengeren Pause. Keine Tarnung,
+// keine Proxys: blockt die Seite weiter, wird das gemeldet statt umgangen.
 async function holen(pfad) {
-  const r = await fetch(BASIS + pfad, { headers: { "User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9" } });
-  if (!r.ok) throw new Error("HTTP " + r.status);
-  return r.text();
+  for (let versuch = 1; ; versuch++) {
+    let r;
+    try {
+      r = await fetch(BASIS + pfad, { headers: { "User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9" }, signal: AbortSignal.timeout(20000) });
+    } catch (e) {
+      if (versuch < 2) { await warte(15000); continue; }
+      throw new Error("Netzwerk: " + e.message);
+    }
+    if (r.ok) return r.text();
+    if (versuch < 2 && (r.status === 403 || r.status === 429 || r.status >= 500)) { await warte(30000); continue; }
+    throw new Error("HTTP " + r.status);
+  }
 }
 
 const arg = process.argv.slice(2);
@@ -109,10 +123,18 @@ if (arg[0] === "--gemeldet" || arg[0] === "--geprueft") {
   daten.geprueft = daten.geprueft || [];
   const gesehen = new Map();
   const fehler = [];
-  for (const [typ, pfad] of SUCHEN) {
+  for (const [i, [typ, pfad]] of SUCHEN.entries()) {
+    if (i > 0) await warte(4000 + Math.random() * 4000);
     try {
       for (const ad of parse(await holen(pfad))) if (!gesehen.has(ad.id)) gesehen.set(ad.id, { typ, ad });
-    } catch (e) { fehler.push(pfad + " (" + e.message + ")"); }
+    } catch (e) {
+      fehler.push(pfad + " (" + e.message + ")");
+      // Die ersten beiden Suchen gesperrt: der Rest ist es fast sicher auch, also aufhoeren
+      if (fehler.length === 2 && i === 1) {
+        for (const [, rest] of SUCHEN.slice(2)) fehler.push(rest + " (uebersprungen)");
+        break;
+      }
+    }
   }
 
   const kandidaten = [], aussortiert = [], best = {};
@@ -161,6 +183,9 @@ if (arg[0] === "--gemeldet" || arg[0] === "--geprueft") {
   // Kompakte Ausgabe fuer den Agenten
   console.log("STAND " + berlin + " | " + gesehen.size + " Anzeigen gelesen | preise.json " + (geaendert ? "geaendert" : "unveraendert"));
   if (fehler.length) console.log("FETCH-FEHLER: " + fehler.join(", "));
+  // Statuszeile fuer den Workflow: BLOCKIERT, wenn keine einzige Suche durchkam
+  const status = fehler.length === SUCHEN.length ? "BLOCKIERT" : fehler.length ? "TEILWEISE" : "OK";
+  console.log("STATUS " + status);
   console.log("BESTPREISE: " + Object.values(best).sort((a, b) => a.produkt.localeCompare(b.produkt))
     .map(b => b.produkt + "/" + b.zustand + " " + b.preis + "€").join(" | "));
   if (aussortiert.length) console.log("AUSSORTIERT: " + aussortiert.map(a => a.p + " " + a.preis + "€ " + a.grund + " " + a.url).join(" ; "));
