@@ -88,22 +88,42 @@ function ffVerdacht(ad) {
 
 const warte = ms => new Promise(r => setTimeout(r, ms));
 
-// Langsam und hoeflich abrufen: Pause zwischen den Seiten, bei 403/429/5xx
-// ein einziger zweiter Versuch nach einer laengeren Pause. Keine Tarnung,
-// keine Proxys: blockt die Seite weiter, wird das gemeldet statt umgangen.
+// Drosselung, damit Kleinanzeigen moeglichst wenig belastet wird:
+// - pro Lauf nur 3 Suchseiten (16 GB immer, die anderen reihum), 25 s Pause dazwischen
+// - bei einer Sperre (403/429) sofort aufhoeren, kein erneuter Versuch, und danach
+//   eine Weile gar nicht mehr anfragen (2 h, bei wiederholter Sperre 4 h, 8 h, max. 12 h)
+// Keine Tarnung, keine Proxys: eine Sperre wird respektiert, nicht umgangen.
+const PRO_LAUF = 3;
+const PAUSE_MS = 25000;
+const DROSSEL = __dirname + "/drossel.json";
+const ladeDrossel = () => { try { return JSON.parse(fs.readFileSync(DROSSEL, "utf8")); } catch (e) { return { pauseBis: null, sperren: 0 }; } };
+const speichereDrossel = d => fs.writeFileSync(DROSSEL, JSON.stringify(d, null, 1) + "\n");
+
+class Gesperrt extends Error {}
+
 async function holen(pfad) {
   for (let versuch = 1; ; versuch++) {
     let r;
     try {
       r = await fetch(BASIS + pfad, { headers: { "User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9" }, signal: AbortSignal.timeout(20000) });
     } catch (e) {
-      if (versuch < 2) { await warte(15000); continue; }
+      if (versuch < 2) { await warte(30000); continue; }
       throw new Error("Netzwerk: " + e.message);
     }
     if (r.ok) return r.text();
-    if (versuch < 2 && (r.status === 403 || r.status === 429 || r.status >= 500)) { await warte(30000); continue; }
+    if (r.status === 403 || r.status === 429) throw new Gesperrt("HTTP " + r.status);
+    if (versuch < 2 && r.status >= 500) { await warte(30000); continue; }
     throw new Error("HTTP " + r.status);
   }
+}
+
+function auswahl() {
+  const slot = Math.floor(Date.now() / (30 * 60000));
+  const rest = SUCHEN.slice(1);
+  const n = PRO_LAUF - 1;
+  const gewaehlt = [SUCHEN[0]];
+  for (let k = 0; k < n; k++) gewaehlt.push(rest[(slot * n + k) % rest.length]);
+  return gewaehlt;
 }
 
 const arg = process.argv.slice(2);
@@ -123,19 +143,35 @@ if (arg[0] === "--gemeldet" || arg[0] === "--geprueft") {
   daten.geprueft = daten.geprueft || [];
   const gesehen = new Map();
   const fehler = [];
-  for (const [i, [typ, pfad]] of SUCHEN.entries()) {
-    if (i > 0) await warte(4000 + Math.random() * 4000);
+  const drossel = ladeDrossel();
+  const drosselVorher = JSON.stringify(drossel);
+  if (drossel.pauseBis && new Date(drossel.pauseBis) > jetzt) {
+    const bis = new Intl.DateTimeFormat("de-DE", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit" }).format(new Date(drossel.pauseBis));
+    console.log("STAND " + berlin + " | Pause nach Sperre bis " + bis + " Uhr, keine Anfrage an Kleinanzeigen");
+    console.log("STATUS PAUSE");
+    console.log("KEINE KANDIDATEN");
+    return;
+  }
+  const suchen = auswahl();
+  let gesperrt = false;
+  for (const [i, [typ, pfad]] of suchen.entries()) {
+    if (i > 0) await warte(PAUSE_MS);
     try {
       for (const ad of parse(await holen(pfad))) if (!gesehen.has(ad.id)) gesehen.set(ad.id, { typ, ad });
     } catch (e) {
       fehler.push(pfad + " (" + e.message + ")");
-      // Die ersten beiden Suchen gesperrt: der Rest ist es fast sicher auch, also aufhoeren
-      if (fehler.length === 2 && i === 1) {
-        for (const [, rest] of SUCHEN.slice(2)) fehler.push(rest + " (uebersprungen)");
-        break;
-      }
+      if (e instanceof Gesperrt) { gesperrt = true; break; } // sofort aufhoeren
     }
   }
+  if (gesperrt) {
+    drossel.sperren = (drossel.sperren || 0) + 1;
+    const stunden = Math.min(12, 2 * 2 ** (drossel.sperren - 1));
+    drossel.pauseBis = new Date(jetzt.getTime() + stunden * 3600000).toISOString();
+  } else if (gesehen.size) {
+    drossel.sperren = 0;
+    drossel.pauseBis = null;
+  }
+  if (JSON.stringify(drossel) !== drosselVorher) speichereDrossel(drossel);
 
   const kandidaten = [], aussortiert = [], best = {};
   for (const { typ, ad } of gesehen.values()) {
@@ -165,6 +201,10 @@ if (arg[0] === "--gemeldet" || arg[0] === "--geprueft") {
   for (const b of Object.values(best)) {
     const letzte = [...daten.verlauf].reverse().find(v => v.produkt === b.produkt && v.zustand === b.zustand && !/\(scam/.test(v.haendler || ""));
     if (letzte && letzte.preis === b.preis && letzte.url === b.ad.url) continue;
+    // Pro Lauf wird nur ein Teil der Suchen gelesen: nur einen niedrigeren Preis
+    // eintragen, sonst hoechstens einmal am Tag, damit der Verlauf nicht hin und her springt
+    const alterH = letzte ? (jetzt - new Date(letzte.datum.replace(" ", "T") + ":00+01:00")) / 3600000 : 99;
+    if (letzte && b.preis >= letzte.preis && alterH < 24) continue;
     daten.verlauf.push({ datum: berlin, produkt: b.produkt, zustand: b.zustand, preis: b.preis, haendler: "Kleinanzeigen " + b.ad.ort, url: b.ad.url });
     geaendert = true;
   }
@@ -184,7 +224,9 @@ if (arg[0] === "--gemeldet" || arg[0] === "--geprueft") {
   console.log("STAND " + berlin + " | " + gesehen.size + " Anzeigen gelesen | preise.json " + (geaendert ? "geaendert" : "unveraendert"));
   if (fehler.length) console.log("FETCH-FEHLER: " + fehler.join(", "));
   // Statuszeile fuer den Workflow: BLOCKIERT, wenn keine einzige Suche durchkam
-  const status = fehler.length === SUCHEN.length ? "BLOCKIERT" : fehler.length ? "TEILWEISE" : "OK";
+  const status = gesperrt ? "BLOCKIERT" : fehler.length ? "TEILWEISE" : "OK";
+  if (gesperrt) console.log("SPERRE: naechster Versuch fruehestens " + drossel.pauseBis);
+  console.log("GELESEN: " + suchen.map(([, p]) => p.split("/")[2]).join(", "));
   console.log("STATUS " + status);
   console.log("BESTPREISE: " + Object.values(best).sort((a, b) => a.produkt.localeCompare(b.produkt))
     .map(b => b.produkt + "/" + b.zustand + " " + b.preis + "€").join(" | "));

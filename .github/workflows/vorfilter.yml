@@ -5,7 +5,7 @@ name: vorfilter
 # falls das Secret NTFY_TOPIC gesetzt ist, eine ntfy-Nachricht geschickt.
 on:
   schedule:
-    - cron: "*/10 * * * *"   # alle 10 Minuten (GitHub laesst geplante Laeufe oft ausfallen)
+    - cron: "7,37 * * * *"   # alle 30 Minuten, je 3 Suchseiten mit 25 s Pause (Kleinanzeigen schonen)
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,7 +13,7 @@ concurrency: vorfilter
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - name: Vorfilter
@@ -40,6 +40,13 @@ jobs:
           neu=$(grep -oP '^STATUS \K\w+' /tmp/ausgabe.txt || echo FEHLER)
           [ "$neu" = "TEILWEISE" ] && neu=OK
           alt=$(cut -d' ' -f1 status.txt 2>/dev/null || echo OK)
+          [ "$neu" = "PAUSE" ] && neu=$alt   # Pause nach Sperre: Status bleibt, keine neue Meldung
+
+          # Drosselung (Pause nach Sperre) merken
+          if [ -f drossel.json ] && [ -n "$(git status --porcelain drossel.json)" ]; then
+            git add drossel.json
+            aenderung=1
+          fi
           if [ "$neu" != "$alt" ]; then
             echo "$neu seit $(TZ=Europe/Berlin date '+%Y-%m-%d %H:%M')" > status.txt
             git add status.txt
@@ -50,7 +57,7 @@ jobs:
                   -d "Kleinanzeigen ist wieder erreichbar, die Suche laeuft." "https://ntfy.sh/$NTFY_TOPIC" || true
               else
                 curl -s -m 20 -H "Title: Preistracker blockiert" -H "Priority: high" -H "Tags: warning" \
-                  -d "Kleinanzeigen blockt die automatische Suche gerade (Status: $neu). Bis es wieder geht, kommen keine Knaller-Meldungen." "https://ntfy.sh/$NTFY_TOPIC" || true
+                  -d "Kleinanzeigen blockt die automatische Suche gerade. Der Tracker fragt jetzt erst einmal ein paar Stunden gar nicht mehr an und versucht es dann langsam wieder." "https://ntfy.sh/$NTFY_TOPIC" || true
               fi
             fi
           fi
