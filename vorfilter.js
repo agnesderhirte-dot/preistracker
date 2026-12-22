@@ -18,7 +18,7 @@ const SUCHEN = [
   ["ssd", "/s-sortierung:preis/steam-deck-ssd/k0"],
 ];
 
-// Knaller-Schwelle (inkl. Versand) und Scam-Untergrenze
+// Knaller-Schwelle (inkl. Versand) und Grenze, unter der ein Preis verdaechtig niedrig ist
 const KNALLER = { "pi5-16gb": 170, "pi5-8gb-set": 165, "pi5-8gb": 130, "ssd2230-1tb": 100, "ssd2230-512": 40 };
 const UNTERGRENZE = { "pi5-16gb": 140, "pi5-8gb-set": 130, "pi5-8gb": 100, "ssd2230-1tb": 60, "ssd2230-512": 25 };
 const VERSAND = { pi: 6, ssd: 5 };
@@ -187,13 +187,13 @@ if (arg[0] === "--gemeldet" || arg[0] === "--geprueft") {
     if (preis > KNALLER[p]) continue;
     const grenze = UNTERGRENZE[p] + (z === "neu" ? 15 : 0);
     let grund = null;
-    if (preis < grenze) grund = "Preis unrealistisch";
-    else if (ffVerdacht(ad)) grund = "F&F/Ueberweisung/Messenger";
+    const billig = preis < grenze; // auffaellig niedrig: Claude prueft den Verkaeufer, Meldung nur mit Warnung
+    if (ffVerdacht(ad)) grund = "F&F/Ueberweisung/Messenger";
     if (grund) { aussortiert.push({ p, preis, url: ad.url, grund }); continue; }
     const schonGemeldet = daten.gemeldet.some(g => g.url === ad.url && preis > g.preis - 10);
     const schonGeprueft = daten.geprueft.some(g => g.url === ad.url && preis >= g.preis);
     if (schonGemeldet || schonGeprueft) continue;
-    kandidaten.push({ produkt: p, zustand: z, preis, basis, versand: ad.versand ? "ja (+" + versand + " geschaetzt)" : "nur Abholung", ort: ad.ort, titel: ad.titel, url: ad.url });
+    kandidaten.push({ produkt: p, billig, zustand: z, preis, basis, versand: ad.versand ? "ja (+" + versand + " geschaetzt)" : "nur Abholung", ort: ad.ort, titel: ad.titel, url: ad.url });
   }
 
   // Bestpreise nur schreiben, wenn sich Preis oder URL geaendert hat
