@@ -3063,6 +3063,38 @@
    "preis": 210,
    "haendler": "Kleinanzeigen 42329 Vohwinkel",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3605480663-168-1578"
+  },
+  {
+   "datum": "2026-12-22 20:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 126,
+   "haendler": "Kleinanzeigen 18273 Güstrow",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16-gb/3605796381-278-112"
+  },
+  {
+   "datum": "2026-12-22 20:05",
+   "produkt": "pi5-16gb",
+   "zustand": "neu",
+   "preis": 356,
+   "haendler": "Kleinanzeigen 89081 Ulm",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-mit-gehaeuse-und-luefter/3603157900-228-9340"
+  },
+  {
+   "datum": "2026-12-22 20:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 50,
+   "haendler": "Kleinanzeigen 20539 Hamburg Rothenburgsort",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-bg5-512gb-ssd-nvme-pcie-4-0-m-2-2230-gesundheit-93-/3604443028-225-9423"
+  },
+  {
+   "datum": "2026-12-22 20:05",
+   "produkt": "ssd2230-512",
+   "zustand": "neu",
+   "preis": 75,
+   "haendler": "Kleinanzeigen 44319 Kurl",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kingston-512-gb-ssd-format-2230-wie-neu-/3568243975-225-28068"
   }
  ],
  "gemeldet": [
