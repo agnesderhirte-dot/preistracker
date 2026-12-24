@@ -3159,6 +3159,30 @@
    "preis": 226,
    "haendler": "Kleinanzeigen 72074 Tübingen",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-nvme-shield-gehaeuse/3601473299-225-9095"
+  },
+  {
+   "datum": "2026-12-24 08:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 106,
+   "haendler": "Kleinanzeigen 22765 Hamburg Ottensen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb/3606303446-228-9504"
+  },
+  {
+   "datum": "2026-12-24 08:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 166,
+   "haendler": "Kleinanzeigen 76571 Gaggenau",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-ovp/3605750306-225-8988"
+  },
+  {
+   "datum": "2026-12-24 08:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 210,
+   "haendler": "Kleinanzeigen 42329 Vohwinkel",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3606721291-228-1578"
   }
  ],
  "gemeldet": [
@@ -3286,6 +3310,12 @@
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-set-neu/3606364146-225-15243",
    "preis": 116,
    "datum": "2026-12-23",
+   "stufe": "knaller"
+  },
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb/3606303446-228-9504",
+   "preis": 106,
+   "datum": "2026-12-24",
    "stufe": "knaller"
   }
  ],
