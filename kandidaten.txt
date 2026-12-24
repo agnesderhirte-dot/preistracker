@@ -1,1 +1,1 @@
-TEST Webhook 2026-12-20T23:13:52Z
+KANDIDAT {"produkt":"pi5-16gb","billig":true,"zustand":"gebraucht","preis":126,"basis":120,"versand":"ja (+6 geschaetzt)","ort":"88410 Bad Wurzach","titel":"Raspberry Pi 5 16 GB","url":"https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16-gb/3606967986-278-8740"}
