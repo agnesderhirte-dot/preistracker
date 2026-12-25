@@ -3319,6 +3319,22 @@
    "preis": 210,
    "haendler": "Kleinanzeigen 42329 Vohwinkel",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-mit-originalzubehoer-und-nvme-ssd-erweit/3606721291-228-1578"
+  },
+  {
+   "datum": "2026-12-25 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 45,
+   "haendler": "Kleinanzeigen 14774 Brandenburg an der Havel",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/3x-512-gb-nvme-ssd-2242/3605157141-225-7741"
+  },
+  {
+   "datum": "2026-12-25 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "neu",
+   "preis": 70,
+   "haendler": "Kleinanzeigen 50823 Ehrenfeld",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kingspec-ssd-512gb-ne-512-2242-m-2-nvme-pcie-neu-ovp/3588106022-225-981"
   }
  ],
  "gemeldet": [
