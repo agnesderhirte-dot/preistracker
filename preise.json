@@ -3508,7 +3508,7 @@
    "datum": "2026-12-27 18:01",
    "produkt": "pi5-8gb",
    "zustand": "neu",
-   "preis": 189.0,
+   "preis": 189,
    "haendler": "geizhals.de Bestpreis (laut Suchergebnis, Seite nicht abrufbar)",
    "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3029981.html"
   },
@@ -3519,6 +3519,22 @@
    "preis": 342.9,
    "haendler": "geizhals.de Bestpreis (laut Suchergebnis, Seite nicht abrufbar)",
    "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
+  },
+  {
+   "datum": "2026-12-27 20:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 196,
+   "haendler": "Kleinanzeigen 22089 Hamburg Eilbek",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-4gb-128gb-nvme-16gb-sdcard-zubehoer/3605786048-228-9467"
+  },
+  {
+   "datum": "2026-12-27 20:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 171,
+   "haendler": "Kleinanzeigen 88131 Lindau",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-neu-raspberry-pi-5-modell-b-8gb-ram-bt-5-0-raspi/3608141765-228-7707"
   }
  ],
  "gemeldet": [
