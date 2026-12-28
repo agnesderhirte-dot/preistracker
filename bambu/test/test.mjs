@@ -52,3 +52,20 @@ test("Meldung nur bei neu, billiger oder besser", () => {
   neueAngebote(s(16.99, "normal"), g); assert.deepEqual(g, {});
   assert.equal(nachricht(s(10, "sehr gut"), 3).priority, 5);
 });
+test("Senden darf nur der eigene Workflow", async () => {
+  const crypto = await import("node:crypto");
+  const { anspruchOk, signaturOk } = createRequire(import.meta.url)("../api/melden.js");
+  const c = { iss: "https://token.actions.githubusercontent.com", aud: "bambu-filament-preise",
+    repository: "agnesderhirte-dot/preistracker", ref: "refs/heads/main", exp: 2000, nbf: 900 };
+  assert.ok(anspruchOk(c, 1000));
+  for (const x of [{ repository: "fremd/repo" }, { ref: "refs/heads/x" }, { aud: "y" }, { iss: "z" }, { exp: 900 }])
+    assert.ok(!anspruchOk({ ...c, ...x }, 1000));
+  const { publicKey, privateKey } = crypto.generateKeyPairSync("rsa", { modulusLength: 2048 });
+  const keys = [{ ...publicKey.export({ format: "jwk" }), kid: "1" }];
+  const b = o => Buffer.from(JSON.stringify(o)).toString("base64url");
+  const daten = b({ alg: "RS256", kid: "1" }) + "." + b(c);
+  const sig = crypto.sign("RSA-SHA256", Buffer.from(daten), privateKey).toString("base64url");
+  assert.ok(signaturOk(daten + "." + sig, keys));
+  assert.ok(!signaturOk(b({ alg: "RS256", kid: "1" }) + "." + b({ ...c, ref: "x" }) + "." + sig, keys));
+  assert.ok(!signaturOk(b({ alg: "none", kid: "1" }) + "." + b(c) + ".", keys));
+});

@@ -35,20 +35,24 @@ export function nachricht(neu, rollen) {
   };
 }
 
+// Versand laeuft ueber die Vercel-Funktion api/melden.js; der Job weist sich mit seinem GitHub-Token aus.
 async function senden(n) {
-  const topic = process.env.NTFY_TOPIC;
-  if (!topic) throw new Error("Secret NTFY_TOPIC fehlt");
   for (let v = 1; ; v++) {
     try {
-      const r = await fetch("https://ntfy.sh/", {
-        method: "POST", body: JSON.stringify({ topic, ...n }), signal: AbortSignal.timeout(20000),
+      const t = await fetch(process.env.ACTIONS_ID_TOKEN_REQUEST_URL + "&audience=bambu-filament-preise", {
+        headers: { Authorization: "Bearer " + process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN }, signal: AbortSignal.timeout(20000),
       });
-      if (!r.ok) throw new Error("ntfy HTTP " + r.status);
+      const { value } = await t.json();
+      const r = await fetch(process.env.BASIS_URL + "/api/melden", {
+        method: "POST", headers: { Authorization: "Bearer " + value, "Content-Type": "application/json" },
+        body: JSON.stringify(n), signal: AbortSignal.timeout(45000),
+      });
+      if (!r.ok) throw new Error("Versand HTTP " + r.status + " " + (await r.text()).slice(0, 200));
       console.log("ntfy gesendet: " + n.title);
       return;
     } catch (e) {
       if (v >= 3) throw e;
-      await new Promise(r => setTimeout(r, 5000));
+      await new Promise(r => setTimeout(r, 10000));
     }
   }
 }
@@ -57,7 +61,7 @@ async function holen() {
   let letzter;
   for (let v = 1; v <= 3; v++) {
     try {
-      const r = await fetch(process.env.PREISE_URL, { signal: AbortSignal.timeout(90000) });
+      const r = await fetch(process.env.BASIS_URL + "/api/preise", { signal: AbortSignal.timeout(90000) });
       const j = await r.json();
       if (r.ok && j.sorten?.length) return j;
       letzter = new Error((j.fehler || ["HTTP " + r.status]).join("; "));

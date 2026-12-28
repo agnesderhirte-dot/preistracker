@@ -14,6 +14,7 @@ on:
         default: false
 permissions:
   contents: write
+  id-token: write   # Ausweis gegenueber der Vercel-Funktion api/melden
 concurrency: bambu-filament
 jobs:
   pruefen:
@@ -23,8 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Preise pruefen
         env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          PREISE_URL: https://bambu-filament-preise.vercel.app/api/preise
+          BASIS_URL: https://bambu-filament-preise.vercel.app
         run: node bambu/pruefen.mjs ${{ github.event_name == 'workflow_dispatch' && '--jetzt' || '' }} ${{ inputs.test && '--test' || '' }}
       - name: Speichern
         run: |
