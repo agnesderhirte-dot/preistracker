@@ -1,0 +1,36 @@
+name: bambu-filament
+# Prueft einmal am Tag die Filamentpreise im Bambu-Lab-EU-Shop und meldet Angebote per ntfy.
+# Zwei Termine, weil GitHub geplante Laeufe manchmal ausfallen laesst; der zweite
+# macht nichts, wenn der erste geklappt hat.
+on:
+  schedule:
+    - cron: "23 7 * * *"
+    - cron: "41 11 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Test-Nachricht aufs Handy schicken"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: bambu-filament
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preise pruefen
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PREISE_URL: https://bambu-filament-preise.vercel.app/api/preise
+        run: node bambu/pruefen.mjs ${{ github.event_name == 'workflow_dispatch' && '--jetzt' || '' }} ${{ inputs.test && '--test' || '' }}
+      - name: Speichern
+        run: |
+          git add bambu/daten.json
+          git diff --cached --quiet && exit 0
+          git config user.name "preistracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Bambu-Preise $(TZ=Europe/Berlin date '+%F')"
+          git push origin HEAD:${{ github.ref_name }} || (git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }})

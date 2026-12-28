@@ -1,1 +1,60 @@
-<!doctype html><title>Test</title>Test
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Filamentpreise Bambu Lab</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f5f2;--karte:#fff;--text:#1c211d;--leise:#5d665f;--linie:#dde1da;--top:#0b7a3b;--gut:#8a5a00;--topbg:#dcf3e4;--gutbg:#fbecc8}
+@media(prefers-color-scheme:dark){:root{--bg:#141715;--karte:#1e2320;--text:#edf1ed;--leise:#a3ada5;--linie:#333a35;--top:#7fe0a5;--gut:#f3c76a;--topbg:#173b26;--gutbg:#42330f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:28px 16px 48px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+p{margin:0}.leise{color:var(--leise);font-size:14px}
+.liste{background:var(--karte);border:1px solid var(--linie);border-radius:14px;margin:24px 0 16px;padding:0 16px}
+.sorte{padding:14px 0;border-top:1px solid var(--linie)}.sorte:first-child{border:0}
+.kopf{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+a{color:inherit;font-weight:600;text-underline-offset:3px;text-decoration-color:var(--leise)}
+.preis{font-size:20px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.marke{font-size:13px;font-weight:600;border-radius:6px;padding:2px 7px;margin-left:8px;white-space:nowrap}
+.top{background:var(--topbg);color:var(--top)}.gut{background:var(--gutbg);color:var(--gut)}
+</style>
+</head>
+<body><main>
+<h1 id="titel">Preise werden geladen …</h1>
+<p class="leise" id="stand"></p>
+<div class="liste" id="liste" hidden></div>
+<p class="leise" id="fuss"></p>
+</main>
+<script>
+const euro = x => x.toLocaleString("de-DE", { style: "currency", currency: "EUR" });
+const el = (tag, klasse, text) => { const e = document.createElement(tag); if (klasse) e.className = klasse; if (text) e.textContent = text; return e; };
+fetch("daten.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  const treffer = d.sorten.filter(s => s.stufe !== "normal").length;
+  document.getElementById("titel").textContent = treffer
+    ? (treffer === 1 ? "1 Angebot" : treffer + " Angebote") + " für " + d.rollen + " Rollen in " + d.rollen + " Farben"
+    : "Gerade kein Angebot für " + d.rollen + " Rollen in " + d.rollen + " Farben";
+  document.getElementById("stand").textContent = "Preis je Rolle, geprüft am " +
+    new Date(d.zeit).toLocaleString("de-DE", { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Berlin" }) + " Uhr";
+  const liste = document.getElementById("liste");
+  for (const s of [...d.sorten].sort((a, b) => a.preis - b.preis)) {
+    const z = el("div", "sorte"), k = el("div", "kopf"), links = el("div");
+    const a = el("a", "", s.name + " " + s.typ); a.href = s.url; links.append(a);
+    if (s.stufe !== "normal") links.append(el("span", "marke " + (s.stufe === "gut" ? "gut" : "top"), s.stufe === "gut" ? "gut" : "sehr gut"));
+    k.append(links, el("span", "preis", euro(s.preis)));
+    const tief = Math.min(...d.verlauf.map(v => v.preise[s.id]).filter(Boolean));
+    const info = [s.farben.length + " Farben lieferbar"];
+    if (s.normal > s.preis) info.push("sonst " + euro(s.normal));
+    const naechste = s.staffel.find(t => t.ab > d.rollen);
+    if (naechste) info.push("ab " + naechste.ab + " Rollen " + euro(naechste.preis));
+    if (tief < s.preis) info.push("Tiefstpreis bisher " + euro(tief));
+    z.append(k, el("p", "leise", info.join(" · "))); liste.append(z);
+  }
+  liste.hidden = false;
+  document.getElementById("fuss").textContent = "Sehr gut heißt bis " + euro(d.sehrGutBis) + ", gut bis " + euro(d.gutBis) +
+    ". Refill ist Filament ohne Spule. Versand kommt je nach Bestellwert dazu.";
+}).catch(() => { document.getElementById("titel").textContent = "Noch keine Preise vorhanden"; });
+</script>
+</body></html>

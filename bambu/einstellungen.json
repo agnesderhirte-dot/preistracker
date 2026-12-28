@@ -1,0 +1,16 @@
+{
+  "rollen": 3,
+  "sehrGutBis": 10.99,
+  "gutBis": 14.99,
+  "produkte": [
+    "pla-basic-filament",
+    "pla-matte",
+    "pla-silk-upgrade",
+    "pla-pure",
+    "pla-translucent",
+    "petg-basic",
+    "petg-matte",
+    "petg-translucent",
+    "abs-filament"
+  ]
+}
