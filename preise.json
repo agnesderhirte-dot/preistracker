@@ -3551,6 +3551,62 @@
       "preis": 342.9,
       "haendler": "geizhals.de Bestpreis (laut Suchergebnis)",
       "url": "https://geizhals.de/raspberry-pi-5-modell-b-a3385835.html"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-8gb",
+      "zustand": "gebraucht",
+      "preis": 149.0,
+      "haendler": "Kleinanzeigen 52078 Aachen-Brand (nur Abholung)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-8gb",
+      "zustand": "gebraucht",
+      "preis": 150.0,
+      "haendler": "Kleinanzeigen 18569 Gingst (VB, zzgl. Versand)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-starter-kit/3608388894-228-29841"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-8gb",
+      "zustand": "neu",
+      "preis": 165.0,
+      "haendler": "Kleinanzeigen 88131 Lindau (OVP, zzgl. Versand)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/-neu-raspberry-pi-5-modell-b-8gb-ram-bt-5-0-raspi/3608141765-228-7707"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-8gb",
+      "zustand": "gebraucht",
+      "preis": 173.49,
+      "haendler": "Kleinanzeigen 47574 Goch privat (SSD HAT+ ohne SSD, Luefter, Netzteil; nur PayPal F&F)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-ssd-hat-und-netzteil/3609232389-228-1147"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-8gb-set",
+      "zustand": "gebraucht",
+      "preis": 200.0,
+      "haendler": "Kleinanzeigen 26133 Oldenburg (NVMe-Erweiterung, SSD unklar)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram-komplettset-mit-nvme-erweiterung/3598804717-228-2647"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-8gb-set",
+      "zustand": "gebraucht",
+      "preis": 245.0,
+      "haendler": "Kleinanzeigen 86842 Tuerkheim (256GB SSD, M.2 HAT, Aktivkuehler, Netzteil)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-nvme-ssd-starter-kit/3591736056-228-7082"
+    },
+    {
+      "datum": "2026-12-28 12:35",
+      "produkt": "pi5-16gb",
+      "zustand": "gebraucht",
+      "preis": 340.0,
+      "haendler": "Kleinanzeigen 21614 Buxtehude (VB)",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16-gb/3603133424-228-3328"
     }
   ],
   "gemeldet": [
