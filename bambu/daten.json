@@ -1,0 +1,725 @@
+{
+ "verlauf": [
+  {
+   "datum": "2026-12-28",
+   "preise": {
+    "pla-basic-filament|Refill": 16.99,
+    "pla-basic-filament|mit Spule": 19.99,
+    "pla-matte|Refill": 16.99,
+    "pla-matte|mit Spule": 19.99,
+    "pla-silk-upgrade|Refill": 16.99,
+    "pla-silk-upgrade|mit Spule": 19.99,
+    "pla-pure|Refill": 18.99,
+    "pla-pure|mit Spule": 21.99,
+    "pla-translucent|mit Spule": 19.99,
+    "petg-basic|Refill": 15.99,
+    "petg-basic|mit Spule": 18.99,
+    "petg-matte|Refill": 15.99,
+    "petg-matte|mit Spule": 18.99,
+    "petg-translucent|Refill": 16.99,
+    "petg-translucent|mit Spule": 19.99,
+    "abs-filament|Refill": 16.99,
+    "abs-filament|mit Spule": 19.99
+   }
+  }
+ ],
+ "gemeldet": {},
+ "fehlschlaege": 0,
+ "geprueft": "2026-12-28",
+ "zeit": "2026-12-28T18:27:16.513Z",
+ "rollen": 3,
+ "sehrGutBis": 10.99,
+ "gutBis": 14.99,
+ "sorten": [
+  {
+   "id": "pla-basic-filament|Refill",
+   "name": "PLA Basic",
+   "typ": "Refill",
+   "preis": 16.99,
+   "normal": 16.99,
+   "stufe": "normal",
+   "farben": [
+    "Jade-Weiß",
+    "Hellgrau",
+    "Gelb",
+    "Sonnenblumen-Gelb",
+    "Gold",
+    "Kürbis-Orange",
+    "Orange",
+    "Hellgrün",
+    "Bambusgrün",
+    "Mistelzweig-Grün",
+    "Pink",
+    "Heißes Pink",
+    "Magenta",
+    "Rot",
+    "Kastanienrot",
+    "Lila",
+    "Indigo-Violett",
+    "Türkis",
+    "Cyan",
+    "Kobaltblau",
+    "Blau",
+    "Braun",
+    "Kakaobraun",
+    "Bronze",
+    "Grau",
+    "Silber",
+    "Blaugrau",
+    "Dunkelgrau",
+    "Schwarz"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 12.74
+    },
+    {
+     "ab": 6,
+     "preis": 11.04
+    },
+    {
+     "ab": 10,
+     "preis": 9.68
+    },
+    {
+     "ab": 14,
+     "preis": 9
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-basic-filament"
+  },
+  {
+   "id": "pla-basic-filament|mit Spule",
+   "name": "PLA Basic",
+   "typ": "mit Spule",
+   "preis": 19.99,
+   "normal": 19.99,
+   "stufe": "normal",
+   "farben": [
+    "Jade-Weiß",
+    "Sonnenblumen-Gelb",
+    "Kürbis-Orange",
+    "Bambusgrün",
+    "Heißes Pink",
+    "Rot",
+    "Indigo-Violett",
+    "Blau",
+    "Kakaobraun",
+    "Grau",
+    "Schwarz"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.99
+    },
+    {
+     "ab": 6,
+     "preis": 12.99
+    },
+    {
+     "ab": 10,
+     "preis": 11.39
+    },
+    {
+     "ab": 14,
+     "preis": 10.59
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-basic-filament"
+  },
+  {
+   "id": "pla-matte|Refill",
+   "name": "PLA Matte",
+   "typ": "Refill",
+   "preis": 16.99,
+   "normal": 16.99,
+   "stufe": "normal",
+   "farben": [
+    "Elfenbeinweiß",
+    "Knochenweiß",
+    "Zitronengelb",
+    "Mandarinorange",
+    "Fliederlila",
+    "Pflaume",
+    "Scharlachrot",
+    "Dunkelrot",
+    "Apfelgrün",
+    "Grasgrün",
+    "Dunkelgrün",
+    "Eisblau",
+    "Himmelblau",
+    "Marineblau",
+    "Dunkelblau",
+    "Wüstengelb",
+    "Latte-Braun",
+    "Dunkelbraun",
+    "Dunkle Schokolade",
+    "Aschgrau",
+    "Nardo-Grau",
+    "Anthrazit"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 12.74
+    },
+    {
+     "ab": 6,
+     "preis": 11.04
+    },
+    {
+     "ab": 10,
+     "preis": 9.68
+    },
+    {
+     "ab": 14,
+     "preis": 9
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-matte"
+  },
+  {
+   "id": "pla-matte|mit Spule",
+   "name": "PLA Matte",
+   "typ": "mit Spule",
+   "preis": 19.99,
+   "normal": 19.99,
+   "stufe": "normal",
+   "farben": [
+    "Elfenbeinweiß",
+    "Mandarinorange",
+    "Scharlachrot",
+    "Marineblau",
+    "Aschgrau",
+    "Anthrazit"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.99
+    },
+    {
+     "ab": 6,
+     "preis": 12.99
+    },
+    {
+     "ab": 10,
+     "preis": 11.39
+    },
+    {
+     "ab": 14,
+     "preis": 10.59
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-matte"
+  },
+  {
+   "id": "pla-silk-upgrade|Refill",
+   "name": "PLA Silk+",
+   "typ": "Refill",
+   "preis": 16.99,
+   "normal": 16.99,
+   "stufe": "normal",
+   "farben": [
+    "Titangrau",
+    "Weiß",
+    "Silber",
+    "Gold"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 12.74
+    },
+    {
+     "ab": 6,
+     "preis": 11.04
+    },
+    {
+     "ab": 10,
+     "preis": 9.68
+    },
+    {
+     "ab": 14,
+     "preis": 9
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-silk-upgrade"
+  },
+  {
+   "id": "pla-silk-upgrade|mit Spule",
+   "name": "PLA Silk+",
+   "typ": "mit Spule",
+   "preis": 19.99,
+   "normal": 19.99,
+   "stufe": "normal",
+   "farben": [
+    "Titangrau",
+    "Gold-Rosa",
+    "Babyblau",
+    "Champagner",
+    "Minze",
+    "Candy-Rot",
+    "Candy-Grün",
+    "Blau",
+    "Lila",
+    "Pink",
+    "Weiß",
+    "Silber",
+    "Gold"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.99
+    },
+    {
+     "ab": 6,
+     "preis": 12.99
+    },
+    {
+     "ab": 10,
+     "preis": 11.39
+    },
+    {
+     "ab": 14,
+     "preis": 10.59
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-silk-upgrade"
+  },
+  {
+   "id": "pla-pure|Refill",
+   "name": "PLA Pure",
+   "typ": "Refill",
+   "preis": 18.99,
+   "normal": 18.99,
+   "stufe": "normal",
+   "farben": [
+    "Milchrosa",
+    "Babyblau",
+    "Aprikose",
+    "Reinweiß",
+    "Absolutes Schwarz"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.24
+    },
+    {
+     "ab": 6,
+     "preis": 12.34
+    },
+    {
+     "ab": 10,
+     "preis": 10.82
+    },
+    {
+     "ab": 14,
+     "preis": 10.06
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-pure"
+  },
+  {
+   "id": "pla-pure|mit Spule",
+   "name": "PLA Pure",
+   "typ": "mit Spule",
+   "preis": 21.99,
+   "normal": 21.99,
+   "stufe": "normal",
+   "farben": [
+    "Milchrosa",
+    "Babyblau",
+    "Aprikose",
+    "Reinweiß",
+    "Absolutes Schwarz"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 16.49
+    },
+    {
+     "ab": 6,
+     "preis": 14.29
+    },
+    {
+     "ab": 10,
+     "preis": 12.53
+    },
+    {
+     "ab": 14,
+     "preis": 11.65
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-pure"
+  },
+  {
+   "id": "pla-translucent|mit Spule",
+   "name": "PLA Translucent",
+   "typ": "mit Spule",
+   "preis": 19.99,
+   "normal": 19.99,
+   "stufe": "normal",
+   "farben": [
+    "Türkis",
+    "Blau",
+    "Lila",
+    "Orange",
+    "Rot",
+    "Helles Jade",
+    "Zartgelb",
+    "Kirschrosa",
+    "Eisblau",
+    "Lavendel"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.99
+    },
+    {
+     "ab": 6,
+     "preis": 12.99
+    },
+    {
+     "ab": 10,
+     "preis": 11.39
+    },
+    {
+     "ab": 14,
+     "preis": 10.59
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/pla-translucent"
+  },
+  {
+   "id": "petg-basic|Refill",
+   "name": "PETG Basic",
+   "typ": "Refill",
+   "preis": 15.99,
+   "normal": 15.99,
+   "stufe": "normal",
+   "farben": [
+    "Orange",
+    "Rot",
+    "Lila",
+    "Gelb",
+    "Sonnenblumengelb",
+    "Grün",
+    "Marineblau",
+    "Reflex Blue",
+    "Dunkelbeige",
+    "Weiß",
+    "Schwarz",
+    "Dunkelbraun",
+    "Grau",
+    "Misty Blue",
+    "Pinien-Grün"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 11.99
+    },
+    {
+     "ab": 6,
+     "preis": 10.39
+    },
+    {
+     "ab": 10,
+     "preis": 9.11
+    },
+    {
+     "ab": 14,
+     "preis": 8.47
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/petg-basic"
+  },
+  {
+   "id": "petg-basic|mit Spule",
+   "name": "PETG Basic",
+   "typ": "mit Spule",
+   "preis": 18.99,
+   "normal": 18.99,
+   "stufe": "normal",
+   "farben": [
+    "Orange",
+    "Rot",
+    "Hot Pink",
+    "Lila",
+    "Gelb",
+    "Sonnenblumengelb",
+    "Grün",
+    "Hellgrün",
+    "Marineblau",
+    "Reflex Blue",
+    "Dunkelbeige",
+    "Weiß",
+    "Schwarz",
+    "Dunkelbraun",
+    "Grau",
+    "Misty Blue",
+    "Pinien-Grün"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.24
+    },
+    {
+     "ab": 6,
+     "preis": 12.34
+    },
+    {
+     "ab": 10,
+     "preis": 10.82
+    },
+    {
+     "ab": 14,
+     "preis": 10.06
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/petg-basic"
+  },
+  {
+   "id": "petg-matte|Refill",
+   "name": "PETG Matte",
+   "typ": "Refill",
+   "preis": 15.99,
+   "normal": 15.99,
+   "stufe": "normal",
+   "farben": [
+    "Black",
+    "White",
+    "Gray",
+    "Pink",
+    "Violet",
+    "Baby Blue",
+    "Avocado Green",
+    "Lime"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 11.99
+    },
+    {
+     "ab": 6,
+     "preis": 10.39
+    },
+    {
+     "ab": 10,
+     "preis": 9.11
+    },
+    {
+     "ab": 14,
+     "preis": 8.47
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/petg-matte"
+  },
+  {
+   "id": "petg-matte|mit Spule",
+   "name": "PETG Matte",
+   "typ": "mit Spule",
+   "preis": 18.99,
+   "normal": 18.99,
+   "stufe": "normal",
+   "farben": [
+    "Black",
+    "White",
+    "Gray",
+    "Pink",
+    "Violet",
+    "Baby Blue",
+    "Avocado Green",
+    "Lime"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.24
+    },
+    {
+     "ab": 6,
+     "preis": 12.34
+    },
+    {
+     "ab": 10,
+     "preis": 10.82
+    },
+    {
+     "ab": 14,
+     "preis": 10.06
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/petg-matte"
+  },
+  {
+   "id": "petg-translucent|Refill",
+   "name": "PETG Translucent",
+   "typ": "Refill",
+   "preis": 16.99,
+   "normal": 16.99,
+   "stufe": "normal",
+   "farben": [
+    "Blaugrün",
+    "Lichtblau",
+    "Transparent",
+    "Pink",
+    "Oliv",
+    "Orange",
+    "Violett",
+    "Braun",
+    "Grau"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 12.74
+    },
+    {
+     "ab": 6,
+     "preis": 11.04
+    },
+    {
+     "ab": 10,
+     "preis": 9.68
+    },
+    {
+     "ab": 14,
+     "preis": 9
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/petg-translucent"
+  },
+  {
+   "id": "petg-translucent|mit Spule",
+   "name": "PETG Translucent",
+   "typ": "mit Spule",
+   "preis": 19.99,
+   "normal": 19.99,
+   "stufe": "normal",
+   "farben": [
+    "Blaugrün",
+    "Lichtblau",
+    "Transparent"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.99
+    },
+    {
+     "ab": 6,
+     "preis": 12.99
+    },
+    {
+     "ab": 10,
+     "preis": 11.39
+    },
+    {
+     "ab": 14,
+     "preis": 10.59
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/petg-translucent"
+  },
+  {
+   "id": "abs-filament|Refill",
+   "name": "ABS",
+   "typ": "Refill",
+   "preis": 16.99,
+   "normal": 16.99,
+   "stufe": "normal",
+   "farben": [
+    "Silber",
+    "Schwarz",
+    "Weiß",
+    "Rot",
+    "Bambu Green",
+    "Orange",
+    "Marineblau",
+    "Mandaringelb",
+    "Blau",
+    "Olive",
+    "Azure"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 12.74
+    },
+    {
+     "ab": 6,
+     "preis": 11.04
+    },
+    {
+     "ab": 10,
+     "preis": 9.68
+    },
+    {
+     "ab": 14,
+     "preis": 9
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/abs-filament"
+  },
+  {
+   "id": "abs-filament|mit Spule",
+   "name": "ABS",
+   "typ": "mit Spule",
+   "preis": 19.99,
+   "normal": 19.99,
+   "stufe": "normal",
+   "farben": [
+    "Silber",
+    "Schwarz",
+    "Weiß"
+   ],
+   "staffel": [
+    {
+     "ab": 4,
+     "preis": 14.99
+    },
+    {
+     "ab": 6,
+     "preis": 12.99
+    },
+    {
+     "ab": 10,
+     "preis": 11.39
+    },
+    {
+     "ab": 14,
+     "preis": 10.59
+    }
+   ],
+   "staffelGelesen": true,
+   "url": "https://eu.store.bambulab.com/de/products/abs-filament"
+  }
+ ],
+ "fehler": []
+}
