@@ -3735,6 +3735,22 @@
    "preis": 66,
    "haendler": "Kleinanzeigen 09356 St. Egidien",
    "url": "https://www.kleinanzeigen.de/s-anzeige/orico-512gb-m-2-2242-nvme-ssd-neuwertig-24-10-26/3603120632-225-4010"
+  },
+  {
+   "datum": "2026-12-29 04:40",
+   "produkt": "ssd2230-1tb",
+   "zustand": "gebraucht",
+   "preis": 94,
+   "haendler": "Kleinanzeigen 10315 Friedrichsfelde",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-nvme-ssd-m-2-2230-pcie-4-0/3609510954-225-25913"
+  },
+  {
+   "datum": "2026-12-29 04:40",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 35,
+   "haendler": "Kleinanzeigen 64625 Bensheim",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wd-pc-sn530-512gb-nvme-ssd-m-2-2242/3610106967-225-4769"
   }
  ],
  "gemeldet": [
@@ -3869,6 +3885,12 @@
    "preis": 106,
    "datum": "2026-12-24",
    "stufe": "knaller"
+  },
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kioxia-1tb-nvme-ssd-m-2-2230-pcie-4-0/3609510954-225-25913",
+   "preis": 91,
+   "datum": "2026-12-29",
+   "stufe": "knaller"
   }
  ],
  "geprueft": [
@@ -3895,6 +3917,12 @@
    "preis": 120,
    "datum": "2026-12-25",
    "ergebnis": "billig, Konto-Alter nicht pruefbar, nur Nachrichtenkontakt (kein Direkt kaufen)"
+  },
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wd-pc-sn530-512gb-nvme-ssd-m-2-2242/3610106967-225-4769",
+   "preis": 35,
+   "datum": "2026-12-29",
+   "ergebnis": "defekt verkauft, ohne Gewaehrleistung"
   }
  ]
 }
