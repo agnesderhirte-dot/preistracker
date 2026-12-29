@@ -21,12 +21,34 @@
     "abs-filament|Refill": 16.99,
     "abs-filament|mit Spule": 19.99
    }
+  },
+  {
+   "datum": "2026-12-29",
+   "preise": {
+    "pla-basic-filament|Refill": 16.99,
+    "pla-basic-filament|mit Spule": 19.99,
+    "pla-matte|Refill": 16.99,
+    "pla-matte|mit Spule": 19.99,
+    "pla-silk-upgrade|Refill": 16.99,
+    "pla-silk-upgrade|mit Spule": 19.99,
+    "pla-pure|Refill": 18.99,
+    "pla-pure|mit Spule": 21.99,
+    "pla-translucent|mit Spule": 19.99,
+    "petg-basic|Refill": 15.99,
+    "petg-basic|mit Spule": 18.99,
+    "petg-matte|Refill": 15.99,
+    "petg-matte|mit Spule": 18.99,
+    "petg-translucent|Refill": 16.99,
+    "petg-translucent|mit Spule": 19.99,
+    "abs-filament|Refill": 16.99,
+    "abs-filament|mit Spule": 19.99
+   }
   }
  ],
  "gemeldet": {},
  "fehlschlaege": 0,
- "geprueft": "2026-12-28",
- "zeit": "2026-12-28T18:27:16.513Z",
+ "geprueft": "2026-12-29",
+ "zeit": "2026-12-29T15:52:56.936Z",
  "rollen": 3,
  "sehrGutBis": 10.99,
  "gutBis": 14.99,
@@ -40,6 +62,7 @@
    "stufe": "normal",
    "farben": [
     "Jade-Weiß",
+    "Beige",
     "Hellgrau",
     "Gelb",
     "Sonnenblumen-Gelb",
@@ -140,7 +163,6 @@
    "stufe": "normal",
    "farben": [
     "Elfenbeinweiß",
-    "Knochenweiß",
     "Zitronengelb",
     "Mandarinorange",
     "Fliederlila",
@@ -155,7 +177,6 @@
     "Marineblau",
     "Dunkelblau",
     "Wüstengelb",
-    "Latte-Braun",
     "Dunkelbraun",
     "Dunkle Schokolade",
     "Aschgrau",
@@ -461,12 +482,10 @@
    "farben": [
     "Orange",
     "Rot",
-    "Hot Pink",
     "Lila",
     "Gelb",
     "Sonnenblumengelb",
     "Grün",
-    "Hellgrün",
     "Marineblau",
     "Reflex Blue",
     "Dunkelbeige",
