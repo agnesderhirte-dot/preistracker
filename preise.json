@@ -3823,6 +3823,38 @@
    "preis": 331,
    "haendler": "Kleinanzeigen 73235 Weilheim an der Teck",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-neu-starter-kit-16gb-128gb-edition/3430433192-228-8465"
+  },
+  {
+   "datum": "2026-12-30 08:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "neu",
+   "preis": 306,
+   "haendler": "Kleinanzeigen 48455 Bad Bentheim",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8-gb-ram-256-gb-nvme-ssd-komplettset-neuwe/3607925676-228-2492"
+  },
+  {
+   "datum": "2026-12-30 08:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 331,
+   "haendler": "Kleinanzeigen 24966 Sörup",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb-ssd-256gb-metallcase/3610362251-225-731"
+  },
+  {
+   "datum": "2026-12-30 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "neu",
+   "preis": 45,
+   "haendler": "Kleinanzeigen 65618 Selters",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/micron-2400-512gb-nvme-ssd-m-2-2230/3609660544-225-4805"
+  },
+  {
+   "datum": "2026-12-30 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 55,
+   "haendler": "Kleinanzeigen 86971 Peiting",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/western-digital-wd-sn740-512gb-m-2-nvme-ssd-pcie-gen-4x4-2230/3604375967-225-5561"
   }
  ],
  "gemeldet": [
