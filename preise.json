@@ -3943,6 +3943,38 @@
    "preis": 226,
    "haendler": "Kleinanzeigen 72074 Tübingen",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-mit-nvme-shield-gehaeuse/3601473299-225-9095"
+  },
+  {
+   "datum": "2026-12-31 08:05",
+   "produkt": "pi5-16gb",
+   "zustand": "gebraucht",
+   "preis": 136,
+   "haendler": "Kleinanzeigen 41747 Viersen",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-/3611866949-228-1791"
+  },
+  {
+   "datum": "2026-12-31 08:05",
+   "produkt": "pi5-8gb",
+   "zustand": "gebraucht",
+   "preis": 149,
+   "haendler": "Kleinanzeigen 52078 Aachen-Brand",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-8gb-ram/3593840642-228-1926"
+  },
+  {
+   "datum": "2026-12-31 08:05",
+   "produkt": "pi5-8gb",
+   "zustand": "neu",
+   "preis": 171,
+   "haendler": "Kleinanzeigen 88131 Lindau",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-neu-raspberry-pi-5-modell-b-8gb-ram-bt-5-0-raspi/3608141765-228-7707"
+  },
+  {
+   "datum": "2026-12-31 08:05",
+   "produkt": "pi5-8gb-set",
+   "zustand": "gebraucht",
+   "preis": 206,
+   "haendler": "Kleinanzeigen 24966 Sörup",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi5-8gb-top-/3610168645-225-731"
   }
  ],
  "gemeldet": [
@@ -4127,6 +4159,12 @@
    "preis": 35,
    "datum": "2026-12-29",
    "ergebnis": "defekt verkauft, ohne Gewaehrleistung"
+  },
+  {
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-/3611866949-228-1791",
+   "preis": 130,
+   "datum": "2026-12-31",
+   "ergebnis": "billig, Direkt kaufen nein, kein Konto-Bewertung"
   }
  ]
 }
