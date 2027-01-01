@@ -4071,6 +4071,22 @@
    "preis": 171,
    "haendler": "Kleinanzeigen 88131 Lindau",
    "url": "https://www.kleinanzeigen.de/s-anzeige/-neu-raspberry-pi-5-modell-b-8gb-ram-bt-5-0-raspi/3608141765-228-7707"
+  },
+  {
+   "datum": "2027-01-01 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 35,
+   "haendler": "Kleinanzeigen 64625 Bensheim",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wd-pc-sn530-512gb-nvme-ssd-m-2-2242/3610106967-225-4769"
+  },
+  {
+   "datum": "2027-01-01 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "neu",
+   "preis": 60,
+   "haendler": "Kleinanzeigen 44137 Innenstadt-West",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/micron-2500-512gb-m-2-2242-nvme-ssd-pcie-4-0-neuwertig/3612339607-225-1110"
   }
  ],
  "gemeldet": [
