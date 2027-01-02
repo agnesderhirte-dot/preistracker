@@ -4103,6 +4103,30 @@
    "preis": 346,
    "haendler": "Kleinanzeigen 21614 Buxtehude",
    "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16-gb/3611512438-228-3328"
+  },
+  {
+   "datum": "2027-01-02 08:05",
+   "produkt": "pi5-16gb",
+   "zustand": "neu",
+   "preis": 326,
+   "haendler": "Kleinanzeigen 40764 Langenfeld",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/raspberry-pi-5-16gb-ram-128gb-sd-kuehler-gehaeuse-neuwertig/3612818773-228-1863"
+  },
+  {
+   "datum": "2027-01-02 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "gebraucht",
+   "preis": 53,
+   "haendler": "Kleinanzeigen 86971 Peiting",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/western-digital-wd-sn740-512gb-m-2-nvme-ssd-pcie-gen-4x4-2230/3604375967-225-5561"
+  },
+  {
+   "datum": "2027-01-02 08:05",
+   "produkt": "ssd2230-512",
+   "zustand": "neu",
+   "preis": 75,
+   "haendler": "Kleinanzeigen 44319 Kurl",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kingston-512-gb-ssd-format-2230-wie-neu-/3568243975-225-28068"
   }
  ],
  "gemeldet": [
