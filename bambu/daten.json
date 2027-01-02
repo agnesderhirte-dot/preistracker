@@ -109,12 +109,34 @@
     "abs-filament|Refill": 16.99,
     "abs-filament|mit Spule": 19.99
    }
+  },
+  {
+   "datum": "2027-01-02",
+   "preise": {
+    "pla-basic-filament|Refill": 16.99,
+    "pla-basic-filament|mit Spule": 19.99,
+    "pla-matte|Refill": 16.99,
+    "pla-matte|mit Spule": 19.99,
+    "pla-silk-upgrade|Refill": 16.99,
+    "pla-silk-upgrade|mit Spule": 19.99,
+    "pla-pure|Refill": 18.99,
+    "pla-pure|mit Spule": 21.99,
+    "pla-translucent|mit Spule": 19.99,
+    "petg-basic|Refill": 15.99,
+    "petg-basic|mit Spule": 18.99,
+    "petg-matte|Refill": 15.99,
+    "petg-matte|mit Spule": 18.99,
+    "petg-translucent|Refill": 16.99,
+    "petg-translucent|mit Spule": 19.99,
+    "abs-filament|Refill": 16.99,
+    "abs-filament|mit Spule": 19.99
+   }
   }
  ],
  "gemeldet": {},
  "fehlschlaege": 0,
- "geprueft": "2027-01-01",
- "zeit": "2027-01-01T15:55:55.164Z",
+ "geprueft": "2027-01-02",
+ "zeit": "2027-01-02T14:41:40.875Z",
  "rollen": 3,
  "sehrGutBis": 10.99,
  "gutBis": 14.99,
@@ -228,9 +250,7 @@
     "Elfenbeinweiß",
     "Zitronengelb",
     "Mandarinorange",
-    "Sakura-Rosa",
     "Fliederlila",
-    "Pflaume",
     "Scharlachrot",
     "Dunkelrot",
     "Apfelgrün",
